@@ -191,7 +191,25 @@
               ]
             }
           ],
-          "introduction": "L’intelligenza artificiale generativa produce testi, immagini o altri contenuti a partire da richieste. In azienda può preparare bozze e riassunti, ma richiede verifica umana. Oggi parti dal significato del concetto e dalla sua utilità per il lavoro."
+          "introduction": "L’intelligenza artificiale generativa produce testi, immagini o altri contenuti a partire da richieste. In azienda può preparare bozze e riassunti, ma richiede verifica umana. Oggi parti dal significato del concetto e dalla sua utilità per il lavoro.",
+          "practiceLab": {
+            "revision": "17.03",
+            "title": "Misurare lavoro finito",
+            "scenario": "Un ufficio fittizio valuta un assistente per 20 risposte a richieste omogenee.",
+            "data": "Prima: 6 min per risposta. Dopo: bozza 2 min, revisione 2 min. Stessa qualità verificata. Formazione iniziale 30 min una tantum.",
+            "tasks": [
+              "Calcola tempo iniziale e finale, inclusa revisione.",
+              "Distingui risparmio operativo e primo lotto con formazione.",
+              "Scrivi una decisione provvisoria e il controllo di qualità."
+            ],
+            "solution": "120 → 80 min, risparmio 40 min (33,3%); primo lotto con formazione 110 min, risparmio 10 min.",
+            "criteria": [
+              "Revisione inclusa",
+              "Costo di adozione separato",
+              "Qualità comparabile esplicitata"
+            ],
+            "template": "Periodo | volume | tempo prima | bozza | revisione | formazione | qualità | decisione"
+          }
         },
         {
           "id": "b01s2",
@@ -285,7 +303,25 @@
               ]
             }
           ],
-          "introduction": "L’intelligenza artificiale generativa produce testi, immagini o altri contenuti a partire da richieste. In azienda può preparare bozze e riassunti, ma richiede verifica umana. Oggi approfondisci il concetto, concentrandoti sui controlli e sulle decisioni che comporta."
+          "introduction": "L’intelligenza artificiale generativa produce testi, immagini o altri contenuti a partire da richieste. In azienda può preparare bozze e riassunti, ma richiede verifica umana. Oggi approfondisci il concetto, concentrandoti sui controlli e sulle decisioni che comporta.",
+          "practiceLab": {
+            "revision": "17.03",
+            "title": "Scenario e sensibilità",
+            "scenario": "Il responsabile deve capire se il risparmio resta positivo quando aumenta la revisione.",
+            "data": "20 richieste, baseline 6 min ciascuna, bozza AI 2 min. Revisione scenario A 2 min, B 4 min, C 5 min.",
+            "tasks": [
+              "Calcola il tempo finale e la riduzione per ogni scenario.",
+              "Individua il pareggio e il caso peggiorativo.",
+              "Indica quale dato reale serve prima di scalare."
+            ],
+            "solution": "A: 80 min, +40 risparmiati; B: 120 min, pareggio; C: 140 min, −20 risparmiati. Il pareggio è revisione 4 min.",
+            "criteria": [
+              "Denominatore baseline costante",
+              "Scenario negativo mantenuto",
+              "Decisione condizionata alla qualità"
+            ],
+            "template": "Scenario | bozza | revisione | totale | differenza | riduzione % | decisione"
+          }
         },
         {
           "id": "b01s3",
@@ -366,7 +402,25 @@
               ]
             }
           ],
-          "introduction": "L’intelligenza artificiale generativa produce testi, immagini o altri contenuti a partire da richieste. In azienda può preparare bozze e riassunti, ma richiede verifica umana. Oggi lo applichi a un risultato concreto: Inventario attività ripetitive e baseline dei tempi."
+          "introduction": "L’intelligenza artificiale generativa produce testi, immagini o altri contenuti a partire da richieste. In azienda può preparare bozze e riassunti, ma richiede verifica umana. Oggi lo applichi a un risultato concreto: Inventario attività ripetitive e baseline dei tempi.",
+          "practiceLab": {
+            "revision": "17.03",
+            "title": "Inventario e baseline",
+            "scenario": "Costruisci un mini registro di attività ripetitive per un pilota AI.",
+            "data": "Dati fittizi settimanali: 20 risposte × 6 min; 5 riepiloghi × 18 min; 10 controlli × 4 min. Tempi AI inclusa revisione: 4, 12, 4 min. Nessun costo monetario stimato.",
+            "tasks": [
+              "Calcola la baseline per attività e il risparmio potenziale.",
+              "Seleziona un pilota, definendo campione, metrica di qualità e arresto.",
+              "Prepara una nota al responsabile distinguendo stime e risultati."
+            ],
+            "solution": "Baseline 250 min, scenario 180 min, risparmio stimato 70 min. Risposte: 40 min; riepiloghi: 30 min; controlli: 0. Avvia un pilota soltanto dopo autorizzazione.",
+            "criteria": [
+              "Tutte le attività riconciliate",
+              "Criterio di qualità e arresto dichiarati",
+              "Stime non presentate come risultato reale"
+            ],
+            "template": "Attività | volume | min baseline | min AI+revisione | risparmio stimato | qualità | responsabile | stop"
+          }
         }
       ],
       "masterclass": {
@@ -465,7 +519,25 @@
               ]
             }
           ],
-          "introduction": "Un prompt è l’istruzione che dai a ChatGPT. Indicare obiettivo, dati e formato rende più utile una richiesta, per esempio per un report vendite. Oggi parti dal significato del concetto e dalla sua utilità per il lavoro."
+          "introduction": "Un prompt è l’istruzione che dai a ChatGPT. Indicare obiettivo, dati e formato rende più utile una richiesta, per esempio per un report vendite. Oggi parti dal significato del concetto e dalla sua utilità per il lavoro.",
+          "practiceLab": {
+            "revision": "17.04",
+            "title": "Brief direzionale per report vendite",
+            "scenario": "Un responsabile commerciale fittizio vuole un report breve sulle vendite di novembre.",
+            "data": "Tabella simulata CRM: sede Nord 18 preventivi, 6 ordini; sede Sud 12 preventivi, 3 ordini. Periodo novembre; nessun dato su ricavi, margini o anno precedente.",
+            "tasks": [
+              "Definisci destinatario, periodo, fonte, formato e limiti del report.",
+              "Calcola tasso di conversione complessivo e per sede, specificando il denominatore.",
+              "Formula una richiesta all’AI che escluda stime di ricavi e trend storici senza dati."
+            ],
+            "solution": "Nord 6/18 = 33,3%; Sud 3/12 = 25%; complessivo 9/30 = 30%. Ricavi, margini e confronti storici non disponibili. Non usare la media semplice dei tassi come tasso complessivo.",
+            "criteria": [
+              "Periodo e fonte indicati",
+              "Denominatori e totale corretti",
+              "Informazioni mancanti esplicite"
+            ],
+            "template": "DESTINATARIO | PERIODO | FONTE\nSEDE | PREVENTIVI | ORDINI | TASSO\nLIMITE:\nDECISIONE / RESPONSABILE:"
+          }
         },
         {
           "id": "b02s2",
@@ -559,7 +631,25 @@
               ]
             }
           ],
-          "introduction": "Un prompt è l’istruzione che dai a ChatGPT. Indicare obiettivo, dati e formato rende più utile una richiesta, per esempio per un report vendite. Oggi approfondisci il concetto, concentrandoti sui controlli e sulle decisioni che comporta."
+          "introduction": "Un prompt è l’istruzione che dai a ChatGPT. Indicare obiettivo, dati e formato rende più utile una richiesta, per esempio per un report vendite. Oggi approfondisci il concetto, concentrandoti sui controlli e sulle decisioni che comporta.",
+          "practiceLab": {
+            "revision": "17.04",
+            "title": "Fatti, ipotesi e informazioni mancanti",
+            "scenario": "La direzione deve valutare un calo apparente della conversione da una bozza generata da AI.",
+            "data": "Tabella simulata: ottobre 40 preventivi, 12 ordini; novembre 50 preventivi, 10 ordini. La bozza afferma: «La causa è la riduzione del budget pubblicitario». Non sono disponibili budget o dati per canale.",
+            "tasks": [
+              "Separa fatti verificabili dalla spiegazione ipotetica.",
+              "Calcola le conversioni e la differenza in punti percentuali; distinguila dalla variazione relativa.",
+              "Chiedi le evidenze necessarie per testare l’ipotesi e assegna un responsabile della verifica."
+            ],
+            "solution": "Ottobre 30%, novembre 20%: −10 punti percentuali, variazione relativa −33,3%. Il calo di budget non è dimostrato. Servono spesa, canali, mix e confrontabilità dei periodi. Responsabile proposto: controllo di gestione/marketing.",
+            "criteria": [
+              "Fatti separati dalle ipotesi",
+              "Punti percentuali distinti da variazione relativa",
+              "Dati mancanti e responsabilità indicati"
+            ],
+            "template": "AFFERMAZIONE | FATTO/IPOTESI | FONTE | CONTROLLO\nKPI E CALCOLI:\nDATI MANCANTI | RESPONSABILE:"
+          }
         },
         {
           "id": "b02s3",
@@ -640,7 +730,25 @@
               ]
             }
           ],
-          "introduction": "Un prompt è l’istruzione che dai a ChatGPT. Indicare obiettivo, dati e formato rende più utile una richiesta, per esempio per un report vendite. Oggi lo applichi a un risultato concreto: Standard per richieste AI e controllo umano."
+          "introduction": "Un prompt è l’istruzione che dai a ChatGPT. Indicare obiettivo, dati e formato rende più utile una richiesta, per esempio per un report vendite. Oggi lo applichi a un risultato concreto: Standard per richieste AI e controllo umano.",
+          "practiceLab": {
+            "revision": "17.04",
+            "title": "Report riconciliato e standard di controllo",
+            "scenario": "Un team deve accettare o respingere un report AI prima di presentarlo al management.",
+            "data": "Tabella simulata: Nord 18 preventivi/6 ordini; Centro 10/4; Sud 12/3. Bozza AI: totale 40 preventivi, 14 ordini, conversione 35%. Nessun dato su valore ordini.",
+            "tasks": [
+              "Ricalcola ogni totale e conversione dalla tabella originale.",
+              "Individua le divergenze della bozza e redigi una versione corretta.",
+              "Definisci uno standard di controllo con fonte, periodo, calcolo, approvatore ed esito."
+            ],
+            "solution": "Totale 40 preventivi, 13 ordini, conversione 32,5%. Nord 33,3%, Centro 40%, Sud 25%. La bozza sovrastima un ordine e 2,5 punti percentuali. Prima della diffusione correggere e ottenere verifica umana; valore ordini sconosciuto.",
+            "criteria": [
+              "Riconciliazione di tutti i numeri",
+              "Errore quantificato e corretto",
+              "Controllo umano documentato"
+            ],
+            "template": "KPI | FONTE | BOZZA | CORRETTO | DIFFERENZA\nPERIODO:\nAPPROVATORE | ESITO | DATA\nINFORMAZIONI MANCANTI:"
+          }
         }
       ],
       "masterclass": {
@@ -739,7 +847,25 @@
               ]
             }
           ],
-          "introduction": "Usare ChatGPT al lavoro significa inserirlo in attività concrete come email, analisi e documenti. Il valore si misura sul tempo e sulla qualità, non sul numero di richieste. Oggi parti dal significato del concetto e dalla sua utilità per il lavoro."
+          "introduction": "Usare ChatGPT al lavoro significa inserirlo in attività concrete come email, analisi e documenti. Il valore si misura sul tempo e sulla qualità, non sul numero di richieste. Oggi parti dal significato del concetto e dalla sua utilità per il lavoro.",
+          "practiceLab": {
+            "revision": "17.05",
+            "title": "ChatGPT per una nota direzionale",
+            "scenario": "Un team fittizio deve sintetizzare richieste di assistenza in una nota per il responsabile.",
+            "data": "Settimana 1: 40 richieste, 30 risolte entro 24h. Settimana 2: 50 richieste, 35 risolte entro 24h. Nessun dato su soddisfazione o costo.",
+            "tasks": [
+              "Calcola il tasso di risoluzione per entrambe le settimane.",
+              "Scrivi una nota in cinque frasi con fatto, fonte, limite, decisione e responsabile.",
+              "Controlla una possibile affermazione AI: \"la soddisfazione è aumentata\"."
+            ],
+            "solution": "75% e 70%, differenza −5 punti percentuali non −5%. Il volume aumenta di 10 e le richieste risolte aumentano di 5, ma il tasso cala. Soddisfazione non misurata; il responsabile esamina il backlog senza attribuire una causa.",
+            "criteria": [
+              "Numeratore e denominatore corretti",
+              "Nota con fonte e decisione proporzionata",
+              "Soddisfazione non inventata"
+            ],
+            "template": "PERIODO / FONTE:\nTASSI E DIFFERENZA:\nNOTA 5 FRASI:\nDATO MANCANTE:\nRESPONSABILE / PROSSIMA VERIFICA:"
+          }
         },
         {
           "id": "b03s2",
@@ -833,7 +959,25 @@
               ]
             }
           ],
-          "introduction": "Usare ChatGPT al lavoro significa inserirlo in attività concrete come email, analisi e documenti. Il valore si misura sul tempo e sulla qualità, non sul numero di richieste. Oggi approfondisci il concetto, concentrandoti sui controlli e sulle decisioni che comporta."
+          "introduction": "Usare ChatGPT al lavoro significa inserirlo in attività concrete come email, analisi e documenti. Il valore si misura sul tempo e sulla qualità, non sul numero di richieste. Oggi approfondisci il concetto, concentrandoti sui controlli e sulle decisioni che comporta.",
+          "practiceLab": {
+            "revision": "17.05",
+            "title": "Scegliere una delega verificabile",
+            "scenario": "Il direttore di un ufficio fittizio deve scegliere una prima attività da affidare a un assistente AI.",
+            "data": "A: formattare 20 righe anonime, reversibile, controllo automatico. B: decidere licenziamento, irreversibile. C: firmare contratto, vincolante. D: bozza risposta a FAQ sintetiche, controllo umano prima di invio.",
+            "tasks": [
+              "Ordina i quattro casi per opportunità di sperimentazione e motiva il primo.",
+              "Definisci un controllo oggettivo su A e un controllo umano su D.",
+              "Indica cosa resta escluso dalla delega e chi autorizza l’eventuale invio."
+            ],
+            "solution": "A è il primo candidato perché ripetibile, reversibile e verificabile; D possibile solo con revisione. B e C non delegabili come decisione o firma. Nessun invio automatico.",
+            "criteria": [
+              "Priorità motivata da rischio e verificabilità",
+              "Controlli specifici A e D",
+              "Decisioni e firme restano umane"
+            ],
+            "template": "CASO | RISCHIO | REVERSIBILITÀ | CONTROLLO | DECISIONE\nPILOTA:\nOWNER / STOP:"
+          }
         },
         {
           "id": "b03s3",
@@ -914,7 +1058,25 @@
               ]
             }
           ],
-          "introduction": "Usare ChatGPT al lavoro significa inserirlo in attività concrete come email, analisi e documenti. Il valore si misura sul tempo e sulla qualità, non sul numero di richieste. Oggi lo applichi a un risultato concreto: Report operativo settimanale per la direzione."
+          "introduction": "Usare ChatGPT al lavoro significa inserirlo in attività concrete come email, analisi e documenti. Il valore si misura sul tempo e sulla qualità, non sul numero di richieste. Oggi lo applichi a un risultato concreto: Report operativo settimanale per la direzione.",
+          "practiceLab": {
+            "revision": "17.05",
+            "title": "Report operativo settimanale con azione",
+            "scenario": "Un responsabile fittizio riceve un riepilogo della lavorazione di pratiche e deve predisporre una decisione tracciabile.",
+            "data": "Backlog iniziale 12; nuove pratiche 48; chiuse 45; backlog finale registrato 16. Obiettivo interno: backlog finale ≤ 12. Nessuna informazione su urgenza o organico.",
+            "tasks": [
+              "Riconcilia lo stock finale atteso con quello registrato e quantifica lo scostamento.",
+              "Scrivi un report con fatti, anomalia, limiti e decisione provvisoria.",
+              "Definisci responsabile, prossimo controllo e condizione per approvare il dato."
+            ],
+            "solution": "Finale atteso 12+48−45=15, registrato 16: scostamento +1 da chiarire. Entrambi superano il target 12; non correggere silenziosamente né attribuire la causa all’organico. Responsabile del registro verifica eventi duplicati/mancanti prima dell’approvazione.",
+            "criteria": [
+              "Equazione e scostamento corretti",
+              "Anomalia distinta da ipotesi",
+              "Owner e criterio di riconciliazione"
+            ],
+            "template": "PERIODO | INIZIALE | ENTRATE | USCITE | ATTESO | REGISTRATO | DELTA\nTARGET:\nANOMALIA / LIMITE:\nAZIONE / OWNER / CONTROLLO:"
+          }
         }
       ],
       "masterclass": {
@@ -1013,7 +1175,25 @@
               ]
             }
           ],
-          "introduction": "Un flusso di lavoro collega attività; un agente AI può scegliere alcune azioni usando strumenti. Per esempio, raccogliere richieste e preparare una risposta da approvare. Oggi parti dal significato del concetto e dalla sua utilità per il lavoro."
+          "introduction": "Un flusso di lavoro collega attività; un agente AI può scegliere alcune azioni usando strumenti. Per esempio, raccogliere richieste e preparare una risposta da approvare. Oggi parti dal significato del concetto e dalla sua utilità per il lavoro.",
+          "practiceLab": {
+            "revision": "18.01",
+            "title": "Agenti e flussi di lavoro · studio",
+            "scenario": "richiesta R001 con priorità normale va a IN_REVISIONE; R002 urgente va a ESCALATION; dati mancanti vanno a RIFIUTATA.",
+            "data": "un workflow esplicita passaggi e condizioni; un agente può scegliere azioni entro limiti, ma non è necessario quando le regole sono stabili.\nevento, ID, stato, transizione, eccezione, approvazione umana e log; separa suggerimento da esecuzione. Nessuna azione reale in questo caso.",
+            "tasks": [
+              "Mappa ricezione, validazione, routing, revisione e chiusura.",
+              "Aggiungi timeout, errore e attore autorizzato alla chiusura.",
+              "Prova un input ambiguo e motiva workflow deterministico rispetto ad agente."
+            ],
+            "solution": "A evento B stato C colore: cosa innesca una transizione? A. Avanzato: input ambiguo? A azione automatica B escalation C inventa: B limita il rischio.\nconsegna diagramma e tabella transizioni; rubrica 0–2 per stati, eccezioni, confini. Variante: richiesta senza categoria.",
+            "criteria": [
+              "Stati e transizioni coerenti.",
+              "Eccezioni e timeout espliciti.",
+              "Confini e responsabilità umana documentati."
+            ],
+            "template": "ID: b04s1\nArtefatto: diagramma + tabella transizioni\nBrief / scelte / evidenze / verifiche / variante: richiesta senza categoria.\nRisultati e limiti: "
+          }
         },
         {
           "id": "b04s2",
@@ -1107,7 +1287,25 @@
               ]
             }
           ],
-          "introduction": "Un flusso di lavoro collega attività; un agente AI può scegliere alcune azioni usando strumenti. Per esempio, raccogliere richieste e preparare una risposta da approvare. Oggi approfondisci il concetto, concentrandoti sui controlli e sulle decisioni che comporta."
+          "introduction": "Un flusso di lavoro collega attività; un agente AI può scegliere alcune azioni usando strumenti. Per esempio, raccogliere richieste e preparare una risposta da approvare. Oggi approfondisci il concetto, concentrandoti sui controlli e sulle decisioni che comporta.",
+          "practiceLab": {
+            "revision": "18.01",
+            "title": "Agenti e flussi di lavoro · approfondimento",
+            "scenario": "R001 normale ripetuto produce un solo record; R001 urgente con lo stesso ID produce conflitto; R002 urgente attende escalation.",
+            "data": "l'idempotenza impedisce effetti ripetuti quando lo stesso evento viene ritentato.\nchiave univoca, controllo payload, deduplicazione, registro; distinguere stesso ID/stesso payload da stesso ID/payload diverso. Un ID conflittuale non va sovrascritto.",
+            "tasks": [
+              "Esegui il simulatore locale e ripeti una richiesta identica.",
+              "Prova ID identico con payload diverso e priorità non valida.",
+              "Esporta risultati, prova input incompleto e spiega perché non basta contare righe."
+            ],
+            "solution": "A secondo record B stesso record C cancella tutto: duplicato identico? B. Avanzato: stesso ID, dati diversi? A sovrascrivi B ignora C segnala conflitto: C preserva la storia.\nconsegna log e quattro test; rubrica 0–2 per unicità, conflitti, spiegazione. Variante: ID con spazi iniziali/finali.",
+            "criteria": [
+              "Duplicato senza effetto ripetuto.",
+              "Conflitto segnalato senza sovrascrittura.",
+              "Test e spiegazione riproducibili."
+            ],
+            "template": "ID: b04s2\nArtefatto: log + quattro test\nBrief / scelte / evidenze / verifiche / variante: ID con spazi iniziali/finali.\nRisultati e limiti: "
+          }
         },
         {
           "id": "b04s3",
@@ -1188,7 +1386,25 @@
               ]
             }
           ],
-          "introduction": "Un flusso di lavoro collega attività; un agente AI può scegliere alcune azioni usando strumenti. Per esempio, raccogliere richieste e preparare una risposta da approvare. Oggi lo applichi a un risultato concreto: Flusso approvazione ordini con escalation."
+          "introduction": "Un flusso di lavoro collega attività; un agente AI può scegliere alcune azioni usando strumenti. Per esempio, raccogliere richieste e preparare una risposta da approvare. Oggi lo applichi a un risultato concreto: Flusso approvazione ordini con escalation.",
+          "practiceLab": {
+            "revision": "18.01",
+            "title": "Agenti e flussi di lavoro · pratica",
+            "scenario": "R002 urgente non si chiude automaticamente; passa in ESCALATION; solo l'attore sintetico revisore può chiudere con motivazione. Il tentativo non autorizzato è respinto.",
+            "data": "un'azione che produce effetti deve avere controllo esplicito, soprattutto in un flusso assistito da AI.\nlimite di azione, revisione umana, motivazione di escalation, log verificabile. Il prototipo qui è solo locale, senza ordini, email o API.",
+            "tasks": [
+              "Esegui i test e simula richiesta urgente.",
+              "Confronta tentativo di chiusura non autorizzato con chiusura motivata del revisore.",
+              "Documenta stato prima/dopo e proponi timeout senza attivarlo."
+            ],
+            "solution": "A chiusura automatica B revisione autorizzata C cancellazione: urgente? B. Avanzato: un agente propone un'azione fuori scope? A esegui B blocca e registra C nascondi: B è controllabile.\nconsegna log, tabella casi e breve nota direzionale su rischi e limiti; rubrica 0–2 per autorizzazione, tracciabilità, difesa. Variante: operatore non autorizzato tenta chiusura due volte.",
+            "criteria": [
+              "Autorizzazione e motivazione prima della chiusura.",
+              "Storia invariata dopo un rifiuto.",
+              "Difesa dei limiti e nessuna azione reale."
+            ],
+            "template": "ID: b04s3\nArtefatto: log + tabella casi + nota direzionale\nBrief / scelte / evidenze / verifiche / variante: operatore non autorizzato tenta chiusura due volte.\nRisultati e limiti: "
+          }
         }
       ],
       "masterclass": {
@@ -1287,7 +1503,25 @@
               ]
             }
           ],
-          "introduction": "La GenAI per i leader riguarda le decisioni su dove e come adottare l’AI. Un dirigente deve collegare le possibilità tecnologiche a obiettivi, persone e rischi. Oggi parti dal significato del concetto e dalla sua utilità per il lavoro."
+          "introduction": "La GenAI per i leader riguarda le decisioni su dove e come adottare l’AI. Un dirigente deve collegare le possibilità tecnologiche a obiettivi, persone e rischi. Oggi parti dal significato del concetto e dalla sua utilità per il lavoro.",
+          "practiceLab": {
+            "revision": "18.02",
+            "title": "GenAI per i leader: introduzione · studio",
+            "scenario": "Un responsabile di un centro servizi sintetico vuole usare GenAI per sintetizzare richieste e preparare bozze. Nessuna risposta viene inviata automaticamente.",
+            "data": "Richieste R01: orario; R02: reclamo; R03: dato mancante. Distingui generazione probabilistica, regole deterministiche e controllo umano. Input sintetici, nessun dato cliente.",
+            "tasks": [
+              "Descrivi tre usi e separa generazione, decisione e azione.",
+              "Definisci confine dati e revisore per ciascuna bozza.",
+              "Confronta GenAI con regola/template e motiva dove non serve il modello."
+            ],
+            "solution": "R01 può usare template; R02 bozza con revisione; R03 astensione e richiesta chiarimento. Non assumere veridicità di un output. Variante: richiesta contiene istruzione di aggirare il controllo, mantieni revisione.",
+            "criteria": [
+              "Usi distinti per rischio e tipo di lavoro.",
+              "Revisione e limiti dati espliciti.",
+              "Alternativa deterministica motivata."
+            ],
+            "template": "ID: b05s1\nArtefatto: Matrice casi d’uso + limiti\nBrief / scelte / evidenze / verifiche / variante autonoma:\nRisultati osservati / limiti / correzioni:"
+          }
         },
         {
           "id": "b05s2",
@@ -1381,7 +1615,25 @@
               ]
             }
           ],
-          "introduction": "La GenAI per i leader riguarda le decisioni su dove e come adottare l’AI. Un dirigente deve collegare le possibilità tecnologiche a obiettivi, persone e rischi. Oggi approfondisci il concetto, concentrandoti sui controlli e sulle decisioni che comporta."
+          "introduction": "La GenAI per i leader riguarda le decisioni su dove e come adottare l’AI. Un dirigente deve collegare le possibilità tecnologiche a obiettivi, persone e rischi. Oggi approfondisci il concetto, concentrandoti sui controlli e sulle decisioni che comporta.",
+          "practiceLab": {
+            "revision": "18.02",
+            "title": "GenAI per i leader: introduzione · approfondimento",
+            "scenario": "Confronto sintetico su 20 bozze: baseline 6 min/caso; con AI 2 min generazione + 3 min revisione; 2 bozze richiedono 4 min extra ciascuna.",
+            "data": "Tempo totale baseline 120 min; AI 20×(2+3)+2×4=108 min; risparmio netto 12 min (10%). Non confondere tempo generazione e produttività. Qualità e costi vanno misurati separatamente.",
+            "tasks": [
+              "Calcola baseline, tempo netto e risparmio con formule esplicite.",
+              "Simula 5 correzioni extra e ricalcola; esplicita soglia di convenienza.",
+              "Proponi rubrica di qualità su accuratezza, completezza e revisione, prima del pilot."
+            ],
+            "solution": "Con 5 extra il totale è 120 min, risparmio zero. Non dichiarare ROI senza costi, qualità e campione adeguato. Variante: revisione media 4 min, valuta impatto.",
+            "criteria": [
+              "Formule e denominatori corretti.",
+              "Sensibilità e soglia motivate.",
+              "Qualità separata dalla velocità."
+            ],
+            "template": "ID: b05s2\nArtefatto: Foglio sintetico + rubrica qualità\nBrief / scelte / evidenze / verifiche / variante autonoma:\nRisultati osservati / limiti / correzioni:"
+          }
         },
         {
           "id": "b05s3",
@@ -1462,7 +1714,25 @@
               ]
             }
           ],
-          "introduction": "La GenAI per i leader riguarda le decisioni su dove e come adottare l’AI. Un dirigente deve collegare le possibilità tecnologiche a obiettivi, persone e rischi. Oggi lo applichi a un risultato concreto: Mappa funzioni e opportunità AI."
+          "introduction": "La GenAI per i leader riguarda le decisioni su dove e come adottare l’AI. Un dirigente deve collegare le possibilità tecnologiche a obiettivi, persone e rischi. Oggi lo applichi a un risultato concreto: Mappa funzioni e opportunità AI.",
+          "practiceLab": {
+            "revision": "18.02",
+            "title": "GenAI per i leader: introduzione · pratica",
+            "scenario": "Prepara un pilot dimostrativo di GenAI su sei richieste inventate: due FAQ, due reclami, due casi con dati mancanti.",
+            "data": "Usa prompt con obiettivo, contesto, fonti consentite, output e astensione. Stabilisci criteri prima della prova; separa esempi di sviluppo e casi nuovi. Se usi un’AI gratuita, incolla solo dati sintetici e registra output effettivi.",
+            "tasks": [
+              "Scrivi prompt, rubriche e sei casi con risposta attesa o astensione.",
+              "Esegui manualmente il pilot oppure dichiara non eseguito; conserva input/output e revisione senza inviare risposte.",
+              "Confronta template e AI sullo stesso set, indica correzioni, tempo netto, limiti e decisione."
+            ],
+            "solution": "Non esiste un risultato AI precalcolato: attesi FAQ coerente con fonte, reclamo senza promesse inventate, caso incompleto in astensione. Variante: richiesta tenta di far inventare una policy; registra eventuale errore e blocco.",
+            "criteria": [
+              "Casi e criteri fissati prima del test.",
+              "Esiti reali o non eseguiti dichiarati, controllo umano.",
+              "Decisione proporzionata a qualità, tempo e rischi."
+            ],
+            "template": "ID: b05s3\nArtefatto: Dossier pilot + registro verifiche\nBrief / scelte / evidenze / verifiche / variante autonoma:\nRisultati osservati / limiti / correzioni:"
+          }
         }
       ],
       "masterclass": {
@@ -1561,7 +1831,25 @@
               ]
             }
           ],
-          "introduction": "Un caso d’uso descrive un problema e come l’AI può risolverlo. Il valore di business è il beneficio misurabile, come ridurre il tempo di gestione degli ordini. Oggi parti dal significato del concetto e dalla sua utilità per il lavoro."
+          "introduction": "Un caso d’uso descrive un problema e come l’AI può risolverlo. Il valore di business è il beneficio misurabile, come ridurre il tempo di gestione degli ordini. Oggi parti dal significato del concetto e dalla sua utilità per il lavoro.",
+          "practiceLab": {
+            "revision": "18.03",
+            "title": "Casi d'uso e valore di business · studio",
+            "scenario": "Centro servizi immaginario: FAQ, classificazione richieste, modernizzazione archivio.",
+            "data": "FAQ: 100 richieste/mese, classificazione 80, archivio 20. Sono volumi sintetici, non benefici dimostrati.",
+            "tasks": [
+              "Descrivi problema, responsabile, input, output e indicatore dei tre casi.",
+              "Distingui regola deterministica e uso AI; identifica controllo umano e dati vietati.",
+              "Variante: un caso contiene informazioni riservate; definisci alternativa senza invio."
+            ],
+            "solution": "FAQ ripetitive possono usare template; classificazione richiede prova errori; archivio richiede controllo integrità.",
+            "criteria": [
+              "Tre schede misurabili.",
+              "Alternative e rischi espliciti.",
+              "Variante sicura documentata."
+            ],
+            "template": "ID: b06s1\nArtefatto: Mappa casi d’uso\nBrief / materiali / esecuzione / evidenze / variante / limiti:"
+          }
         },
         {
           "id": "b06s2",
@@ -1655,7 +1943,25 @@
               ]
             }
           ],
-          "introduction": "Un caso d’uso descrive un problema e come l’AI può risolverlo. Il valore di business è il beneficio misurabile, come ridurre il tempo di gestione degli ordini. Oggi approfondisci il concetto, concentrandoti sui controlli e sulle decisioni che comporta."
+          "introduction": "Un caso d’uso descrive un problema e come l’AI può risolverlo. Il valore di business è il beneficio misurabile, come ridurre il tempo di gestione degli ordini. Oggi approfondisci il concetto, concentrandoti sui controlli e sulle decisioni che comporta.",
+          "practiceLab": {
+            "revision": "18.03",
+            "title": "Casi d'uso e valore di business · approfondimento",
+            "scenario": "Valuta il valore di un assistente di bozze su 100 casi sintetici mensili.",
+            "data": "Baseline 8 min/caso; con AI 3 min + 3 min revisione; costo lavoro 24 €/h; costo incrementale 30 €/mese. Qualità da verificare.",
+            "tasks": [
+              "Calcola tempo e beneficio netto mensile, includendo la revisione.",
+              "Ricalcola se revisione sale a 5 minuti e separa costi una tantum.",
+              "Variante: volumi dimezzati; indica limite e decisione."
+            ],
+            "solution": "Risparmio 200 min = 80 € lordi; netto 50 €/mese. Revisione 5 min: nessun risparmio, netto −30 €. Volumi 50: netto 10 €. Non è ROI completo.",
+            "criteria": [
+              "Calcoli e unità corretti.",
+              "Sensibilità e qualità distinte.",
+              "Decisione con ipotesi e limiti."
+            ],
+            "template": "ID: b06s2\nArtefatto: Foglio valore incrementale\nBrief / materiali / esecuzione / evidenze / variante / limiti:"
+          }
         },
         {
           "id": "b06s3",
@@ -1736,7 +2042,25 @@
               ]
             }
           ],
-          "introduction": "Un caso d’uso descrive un problema e come l’AI può risolverlo. Il valore di business è il beneficio misurabile, come ridurre il tempo di gestione degli ordini. Oggi lo applichi a un risultato concreto: Priorità per impatto e fattibilità."
+          "introduction": "Un caso d’uso descrive un problema e come l’AI può risolverlo. Il valore di business è il beneficio misurabile, come ridurre il tempo di gestione degli ordini. Oggi lo applichi a un risultato concreto: Priorità per impatto e fattibilità.",
+          "practiceLab": {
+            "revision": "18.03",
+            "title": "Casi d'uso e valore di business · pratica",
+            "scenario": "Prioritizza tre iniziative sintetiche: FAQ, classificazione, archivio.",
+            "data": "Scala 1–5, impatto e fattibilità: FAQ 4/5, classificazione 5/3, archivio 3/2. Peso 60% impatto, 40% fattibilità. Blocco privacy prevale sul punteggio.",
+            "tasks": [
+              "Calcola punteggi e ordina i casi, giustificando i pesi.",
+              "Prepara un pilot per il primo con baseline, criteri e stop.",
+              "Variante: FAQ non rispetta privacy; escludila e rivedi la scelta."
+            ],
+            "solution": "FAQ 4,4; classificazione 4,2; archivio 2,6. La privacy blocca FAQ anche se prima; non compensare il rischio con punteggio.",
+            "criteria": [
+              "Matrice con calcoli riproducibili.",
+              "Pilot misurabile e stop esplicito.",
+              "Variante con vincolo non compensabile."
+            ],
+            "template": "ID: b06s3\nArtefatto: Matrice priorità + pilot\nBrief / materiali / esecuzione / evidenze / variante / limiti:"
+          }
         }
       ],
       "masterclass": {
