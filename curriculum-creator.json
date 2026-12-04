@@ -3456,7 +3456,35 @@
               ]
             }
           ],
-          "introduction": "HTML semantico usa elementi che descrivono il significato del contenuto. Un titolo e un pulsante riconoscibili aiutano browser e tecnologie assistive a interpretare la pagina."
+          "introduction": "HTML semantico usa elementi che descrivono il significato del contenuto. Un titolo e un pulsante riconoscibili aiutano browser e tecnologie assistive a interpretare la pagina.",
+          "practiceLab": {
+            "revision": "18.04",
+            "title": "Pagina semantica",
+            "scenario": "Biblioteca demo: pagina leggibile da tecnologie assistive.",
+            "data": "Menu, articolo, copyright; un contenuto principale.",
+            "tasks": [
+              "Scrivi scheletro header/nav/main/footer con titoli gerarchici.",
+              "Verifica landmark e ordine heading; correggi duplicazioni.",
+              "Aggiungi una seconda navigazione con etichetta distinta."
+            ],
+            "solution": "main identifica il contenuto principale; nav e footer hanno ruoli differenti.",
+            "criteria": [
+              "Artefatto riproducibile e input dichiarati.",
+              "Controllo con esiti e casi limite.",
+              "Variante documentata e limiti espliciti."
+            ],
+            "template": "ID: cr-w07s1\nArtefatto: Scheletro HTML semantico\nBrief / input / esecuzione / prove / variante / limiti:",
+            "interactive": {
+              "question": "Quale elemento contiene l'articolo principale?",
+              "options": [
+                "nav",
+                "main",
+                "footer"
+              ],
+              "answer": 1,
+              "feedback": "main identifica il contenuto principale; nav e footer hanno ruoli differenti."
+            }
+          }
         },
         {
           "id": "cr-w07s2",
@@ -3543,7 +3571,35 @@
               ]
             }
           ],
-          "introduction": "Un layout responsive si adatta alla dimensione dello schermo. Una griglia a tre colonne sul computer può diventare una colonna sul telefono."
+          "introduction": "Un layout responsive si adatta alla dimensione dello schermo. Una griglia a tre colonne sul computer può diventare una colonna sul telefono.",
+          "practiceLab": {
+            "revision": "18.04",
+            "title": "Layout responsive",
+            "scenario": "Catalogo demo: passa da telefono a desktop senza overflow.",
+            "data": "Tre card da 260 px; viewport 320, 768, 1280 px; gap 16 px.",
+            "tasks": [
+              "Crea griglia fluida con breakpoint motivato.",
+              "Prova tre larghezze e zoom 200%; registra overflow e correzioni.",
+              "Prova titolo di 80 caratteri e immagine larga."
+            ],
+            "solution": "Tre card richiedono 812 px; due 536 px. Il contenitore reale può essere più stretto.",
+            "criteria": [
+              "Artefatto riproducibile e input dichiarati.",
+              "Controllo con esiti e casi limite.",
+              "Variante documentata e limiti espliciti."
+            ],
+            "template": "ID: cr-w07s2\nArtefatto: Griglia responsive e test\nBrief / input / esecuzione / prove / variante / limiti:",
+            "interactive": {
+              "question": "Quante card da 260 px e gap 16 entrano in 768 px senza margini?",
+              "options": [
+                "2",
+                "3",
+                "4"
+              ],
+              "answer": 0,
+              "feedback": "Tre card richiedono 812 px; due 536 px. Il contenitore reale può essere più stretto."
+            }
+          }
         },
         {
           "id": "cr-w07s3",
@@ -3630,7 +3686,35 @@
               ]
             }
           ],
-          "introduction": "CSS definisce l’aspetto di una pagina; un componente CSS riutilizza regole per elementi simili. Un unico stile per i pulsanti rende più semplice mantenere coerenza."
+          "introduction": "CSS definisce l’aspetto di una pagina; un componente CSS riutilizza regole per elementi simili. Un unico stile per i pulsanti rende più semplice mantenere coerenza.",
+          "practiceLab": {
+            "revision": "18.04",
+            "title": "Componenti CSS",
+            "scenario": "Componenti di un catalogo fittizio.",
+            "data": "Pulsante normale, focus, disabled; card con titolo lungo; token 8/16/24.",
+            "tasks": [
+              "Definisci token e classi; realizza due card e tre stati.",
+              "Verifica focus visibile, disabled e testo lungo.",
+              "Applica tema alternativo tramite token senza duplicare componenti."
+            ],
+            "solution": "Una variabile CSS centralizza la scelta; il componente conserva il ruolo.",
+            "criteria": [
+              "Artefatto riproducibile e input dichiarati.",
+              "Controllo con esiti e casi limite.",
+              "Variante documentata e limiti espliciti."
+            ],
+            "template": "ID: cr-w07s3\nArtefatto: Componenti e stati\nBrief / input / esecuzione / prove / variante / limiti:",
+            "interactive": {
+              "question": "Come condividi la spaziatura?",
+              "options": [
+                "Stili inline duplicati",
+                "Variabile CSS condivisa",
+                "ID diverso per istanza"
+              ],
+              "answer": 1,
+              "feedback": "Una variabile CSS centralizza la scelta; il componente conserva il ruolo."
+            }
+          }
         },
         {
           "id": "cr-w07s4",
@@ -3717,7 +3801,35 @@
               ]
             }
           ],
-          "introduction": "L’accessibilità permette a persone con esigenze diverse di usare un prodotto. Contrasto, etichette e navigazione da tastiera sono esempi di accorgimenti utili."
+          "introduction": "L’accessibilità permette a persone con esigenze diverse di usare un prodotto. Contrasto, etichette e navigazione da tastiera sono esempi di accorgimenti utili.",
+          "practiceLab": {
+            "revision": "18.04",
+            "title": "Accessibilità",
+            "scenario": "Audit di un form di iscrizione simulato.",
+            "data": "Nome demo, email demo, scelta; pulsante e messaggio errore.",
+            "tasks": [
+              "Associa label ai campi e usa pulsante nativo.",
+              "Prova tab, shift-tab, invio ed errori non basati solo sul colore.",
+              "Simula errore sul secondo campo e zoom 200%."
+            ],
+            "solution": "Un messaggio testuale associato al campo comunica il problema anche senza colore.",
+            "criteria": [
+              "Artefatto riproducibile e input dichiarati.",
+              "Controllo con esiti e casi limite.",
+              "Variante documentata e limiti espliciti."
+            ],
+            "template": "ID: cr-w07s4\nArtefatto: Audit accessibilità\nBrief / input / esecuzione / prove / variante / limiti:",
+            "interactive": {
+              "question": "Come rendi un errore comprensibile senza colore?",
+              "options": [
+                "Solo bordo rosso",
+                "Testo associato al campo",
+                "Nascondere il campo"
+              ],
+              "answer": 1,
+              "feedback": "Un messaggio testuale associato al campo comunica il problema anche senza colore."
+            }
+          }
         },
         {
           "id": "cr-w07s5",
@@ -3804,7 +3916,35 @@
               ]
             }
           ],
-          "introduction": "Una landing page è una pagina progettata per presentare un’offerta e guidare a un’azione. Un titolo chiaro e un pulsante di iscrizione possono bastare per iniziare."
+          "introduction": "Una landing page è una pagina progettata per presentare un’offerta e guidare a un’azione. Un titolo chiaro e un pulsante di iscrizione possono bastare per iniziare.",
+          "practiceLab": {
+            "revision": "18.04",
+            "title": "Landing page",
+            "scenario": "Landing demo per prestito libri.",
+            "data": "Titolo, valore, tre vantaggi, CTA demo, FAQ; nessun invio reale.",
+            "tasks": [
+              "Costruisci pagina con CTA e gerarchia visiva.",
+              "Verifica CTA, mobile, tastiera e assenza di promesse reali.",
+              "Disattiva immagini e verifica leggibilità."
+            ],
+            "solution": "Il risultato osservabile e l'accessibilità contano più della decorazione.",
+            "criteria": [
+              "Artefatto riproducibile e input dichiarati.",
+              "Controllo con esiti e casi limite.",
+              "Variante documentata e limiti espliciti."
+            ],
+            "template": "ID: cr-w07s5\nArtefatto: Landing e prove\nBrief / input / esecuzione / prove / variante / limiti:",
+            "interactive": {
+              "question": "Quale criterio verifica la CTA?",
+              "options": [
+                "Il colore piace",
+                "È azionabile da tastiera e apre il contenuto previsto",
+                "Tre animazioni"
+              ],
+              "answer": 1,
+              "feedback": "Il risultato osservabile e l'accessibilità contano più della decorazione."
+            }
+          }
         }
       ],
       "masterclass": {
@@ -3905,7 +4045,35 @@
               ]
             }
           ],
-          "introduction": "Una funzione JavaScript è un blocco di istruzioni riutilizzabile. Come una calcolatrice, può ricevere due numeri e restituire il totale."
+          "introduction": "Una funzione JavaScript è un blocco di istruzioni riutilizzabile. Come una calcolatrice, può ricevere due numeri e restituire il totale.",
+          "practiceLab": {
+            "revision": "18.04",
+            "title": "Funzioni",
+            "scenario": "Motore di preventivo per prodotti inventati.",
+            "data": "Quantità 3, prezzo 12 euro, sconto 10%; input negativo da rifiutare.",
+            "tasks": [
+              "Scrivi funzione pura che valida input e restituisce totale.",
+              "Prova zero, tre unità, negativo e stringa non numerica.",
+              "Separa calcolo e formattazione monetaria."
+            ],
+            "solution": "3 × 12 × 0,90 = 32,40 euro; usa centesimi per il denaro.",
+            "criteria": [
+              "Artefatto riproducibile e input dichiarati.",
+              "Controllo con esiti e casi limite.",
+              "Variante documentata e limiti espliciti."
+            ],
+            "template": "ID: cr-w08s1\nArtefatto: Funzione pura e test\nBrief / input / esecuzione / prove / variante / limiti:",
+            "interactive": {
+              "question": "Totale dopo sconto?",
+              "options": [
+                "36 euro",
+                "32,40 euro",
+                "3,60 euro"
+              ],
+              "answer": 1,
+              "feedback": "3 × 12 × 0,90 = 32,40 euro; usa centesimi per il denaro."
+            }
+          }
         },
         {
           "id": "cr-w08s2",
@@ -3992,7 +4160,35 @@
               ]
             }
           ],
-          "introduction": "Il DOM rappresenta gli elementi della pagina; gli eventi segnalano azioni come un clic. Insieme permettono di aggiornare un contatore quando premi un pulsante."
+          "introduction": "Il DOM rappresenta gli elementi della pagina; gli eventi segnalano azioni come un clic. Insieme permettono di aggiornare un contatore quando premi un pulsante.",
+          "practiceLab": {
+            "revision": "18.04",
+            "title": "DOM ed eventi",
+            "scenario": "Contatore di libri letti in una demo.",
+            "data": "Stato 0; incrementa, decrementa, reset; minimo zero.",
+            "tasks": [
+              "Separa stato, eventi e rendering; realizza i pulsanti.",
+              "Prova +1,+1,-1,reset,-1 e verifica minimo.",
+              "Aggiungi feedback accessibile senza duplicare listener."
+            ],
+            "solution": "Reset riporta a zero; il vincolo impedisce negativi.",
+            "criteria": [
+              "Artefatto riproducibile e input dichiarati.",
+              "Controllo con esiti e casi limite.",
+              "Variante documentata e limiti espliciti."
+            ],
+            "template": "ID: cr-w08s2\nArtefatto: Contatore e transizioni\nBrief / input / esecuzione / prove / variante / limiti:",
+            "interactive": {
+              "question": "Risultato della sequenza?",
+              "options": [
+                "0",
+                "-1",
+                "1"
+              ],
+              "answer": 0,
+              "feedback": "Reset riporta a zero; il vincolo impedisce negativi."
+            }
+          }
         },
         {
           "id": "cr-w08s3",
@@ -4079,7 +4275,35 @@
               ]
             }
           ],
-          "introduction": "Un form raccoglie dati attraverso campi e pulsanti. Un modulo di iscrizione deve controllare che i dati richiesti siano presenti prima di inviarli."
+          "introduction": "Un form raccoglie dati attraverso campi e pulsanti. Un modulo di iscrizione deve controllare che i dati richiesti siano presenti prima di inviarli.",
+          "practiceLab": {
+            "revision": "18.04",
+            "title": "Form",
+            "scenario": "Prenotazione esclusivamente simulata.",
+            "data": "Posti interi 1–4; email fittizia; consenso demo.",
+            "tasks": [
+              "Valida gli input e mostra errori specifici senza invio.",
+              "Prova 0, 1, 4, 5, 2,5 e vuoto.",
+              "Preserva input dopo errore; annulla senza scrivere."
+            ],
+            "solution": "Solo interi tra 1 e 4 inclusi.",
+            "criteria": [
+              "Artefatto riproducibile e input dichiarati.",
+              "Controllo con esiti e casi limite.",
+              "Variante documentata e limiti espliciti."
+            ],
+            "template": "ID: cr-w08s3\nArtefatto: Form e test confine\nBrief / input / esecuzione / prove / variante / limiti:",
+            "interactive": {
+              "question": "Quale valore è ammissibile?",
+              "options": [
+                "0",
+                "2,5",
+                "4"
+              ],
+              "answer": 2,
+              "feedback": "Solo interi tra 1 e 4 inclusi."
+            }
+          }
         },
         {
           "id": "cr-w08s4",
@@ -4166,7 +4390,35 @@
               ]
             }
           ],
-          "introduction": "Lo storage locale conserva piccoli dati nel browser. Può ricordare una preferenza grafica dopo la chiusura della pagina, ma non è un deposito sicuro per password."
+          "introduction": "Lo storage locale conserva piccoli dati nel browser. Può ricordare una preferenza grafica dopo la chiusura della pagina, ma non è un deposito sicuro per password.",
+          "practiceLab": {
+            "revision": "18.04",
+            "title": "Storage locale",
+            "scenario": "Archivio di preferenze sintetiche.",
+            "data": "Chiave demo isolata, schema 1, tema e filtro; JSON corrotto.",
+            "tasks": [
+              "Implementa lettura/scrittura volontaria e validazione.",
+              "Prova reload, dato assente e JSON corrotto.",
+              "Simula quota esaurita e conserva valore precedente."
+            ],
+            "solution": "Non eseguire né sovrascrivere dati non riconosciuti; ripristino esplicito.",
+            "criteria": [
+              "Artefatto riproducibile e input dichiarati.",
+              "Controllo con esiti e casi limite.",
+              "Variante documentata e limiti espliciti."
+            ],
+            "template": "ID: cr-w08s4\nArtefatto: Storage isolato e prove\nBrief / input / esecuzione / prove / variante / limiti:",
+            "interactive": {
+              "question": "Come gestire JSON corrotto?",
+              "options": [
+                "Sovrascrivere subito",
+                "Segnalare e offrire ripristino esplicito",
+                "Usare eval"
+              ],
+              "answer": 1,
+              "feedback": "Non eseguire né sovrascrivere dati non riconosciuti; ripristino esplicito."
+            }
+          }
         },
         {
           "id": "cr-w08s5",
@@ -4253,7 +4505,35 @@
               ]
             }
           ],
-          "introduction": "Una mini app combina interfaccia, logica e dati per svolgere un compito semplice. Una lista di attività è un buon esempio di prodotto da costruire e provare."
+          "introduction": "Una mini app combina interfaccia, logica e dati per svolgere un compito semplice. Una lista di attività è un buon esempio di prodotto da costruire e provare.",
+          "practiceLab": {
+            "revision": "18.04",
+            "title": "Mini app",
+            "scenario": "Mini app lista attività sintetiche.",
+            "data": "Tre task con ID stabili; aggiungi, filtra, completa; niente backend.",
+            "tasks": [
+              "Realizza stato, filtri e rendering con ID stabili.",
+              "Prova completamento dopo filtro, input vuoto e duplicati.",
+              "Prepara esportazione leggibile senza segreti."
+            ],
+            "solution": "L'ID stabile distingue i record dopo filtri e ordinamenti.",
+            "criteria": [
+              "Artefatto riproducibile e input dichiarati.",
+              "Controllo con esiti e casi limite.",
+              "Variante documentata e limiti espliciti."
+            ],
+            "template": "ID: cr-w08s5\nArtefatto: Mini app e regressione\nBrief / input / esecuzione / prove / variante / limiti:",
+            "interactive": {
+              "question": "Quale identificatore resta valido dopo ordinamento?",
+              "options": [
+                "Indice",
+                "Titolo modificabile",
+                "ID stabile"
+              ],
+              "answer": 2,
+              "feedback": "L'ID stabile distingue i record dopo filtri e ordinamenti."
+            }
+          }
         }
       ],
       "masterclass": {

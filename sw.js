@@ -1,15 +1,15 @@
 // Academy 0.16.UX1-R5 — verified shell, no auth/error response caching.
-const VERSION = "6.6.1-premium-visual-16ux1-evolution-18-03-icon2";
+const VERSION = "6.6.1-premium-visual-16ux1-evolution-18-04-icon2";
 const PREFIX = "ai-creator-academy-";
 const CACHE = PREFIX + VERSION;
 const HASHES = {
   "apple-touch-icon.png": "87ed5a0d2788f697dd2b5a7a28bdbd9f3747fde5e9a417adf78af1ad05922edf",
   "courses.json": "7dafbb6897cadab7a403a51a979e1b2446d7a5a139b2fcf0901ea70ad1bbf477",
-  "curriculum-business.json": "5ed0891a73fce5b5ad3a898b06cd899ea2187c2a348d741c3bc0d0ef45a136c5",
-  "curriculum-creator.json": "029db4dc2889d2283403f7d5bf0f288336778b47a95edabc802e6028b469a315",
+  "curriculum-business.json": "545c2144fb5e5dc69740b9191966ba117a4388eeb581dee0b823e0ee96accf76",
+  "curriculum-creator.json": "3013c458a7d03408f0ccc639126f66a2d9a07c3cc59f52542c1272b8a76d653f",
   "icon-192.png": "12d3dbfdf0d854d3c6c3b0533a3d22330383ede670174b39452ef44b1ba97b19",
   "icon-512.png": "8c2feed86daed1d960e35ba131761faaacc27b70ac185aee06b76697f28f578f",
-  "index.html": "63129bf9d13b71f126c415d400045e36fce155bc7cdcaad08811ee038b538a47",
+  "index.html": "ab6c31ea107178e7e0ab8fdcaaad0fae0f5bc6d5c30c1f72256a2a952b01f61e",
   "manifest.webmanifest": "0b83195c29746c6a733a6d7a22a7d23bcf8f623ea7ad9bc0f878815e43382a30"
 };
 const BASE = new URL("./", self.location.href);

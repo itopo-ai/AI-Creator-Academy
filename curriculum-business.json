@@ -2159,7 +2159,35 @@
               ]
             }
           ],
-          "introduction": "La fattibilità indica se un progetto è realizzabile; il ritorno dell’investimento confronta benefici e costi. Un risparmio di ore deve giustificare spese e controlli. Oggi parti dal significato del concetto e dalla sua utilità per il lavoro."
+          "introduction": "La fattibilità indica se un progetto è realizzabile; il ritorno dell’investimento confronta benefici e costi. Un risparmio di ore deve giustificare spese e controlli. Oggi parti dal significato del concetto e dalla sua utilità per il lavoro.",
+          "practiceLab": {
+            "revision": "18.04",
+            "title": "Fattibilità e ritorno dell'investimento · studio",
+            "scenario": "Centro servizi fittizio valuta un pilota AI annuale.",
+            "data": "Benefici 12.000 euro, costo totale 8.000 euro nello stesso periodo.",
+            "tasks": [
+              "Elenca costi, benefici, ipotesi e responsabile.",
+              "Calcola ROI netto e confronta rapporto lordo.",
+              "Riduci benefici del 25%; registra decisione condizionata."
+            ],
+            "solution": "(12.000−8.000)/8.000=50%; variante 12,5%.",
+            "criteria": [
+              "Artefatto riproducibile e input dichiarati.",
+              "Controllo con esiti e casi limite.",
+              "Variante documentata e limiti espliciti."
+            ],
+            "template": "ID: b07s1\nArtefatto: Scheda fattibilità e ROI\nBrief / input / esecuzione / prove / variante / limiti:",
+            "interactive": {
+              "question": "ROI annuale base?",
+              "options": [
+                "150%",
+                "50%",
+                "33,3%"
+              ],
+              "answer": 1,
+              "feedback": "(12.000−8.000)/8.000=50%; variante 12,5%."
+            }
+          }
         },
         {
           "id": "b07s2",
@@ -2253,7 +2281,35 @@
               ]
             }
           ],
-          "introduction": "La fattibilità indica se un progetto è realizzabile; il ritorno dell’investimento confronta benefici e costi. Un risparmio di ore deve giustificare spese e controlli. Oggi approfondisci il concetto, concentrandoti sui controlli e sulle decisioni che comporta."
+          "introduction": "La fattibilità indica se un progetto è realizzabile; il ritorno dell’investimento confronta benefici e costi. Un risparmio di ore deve giustificare spese e controlli. Oggi approfondisci il concetto, concentrandoti sui controlli e sulle decisioni che comporta.",
+          "practiceLab": {
+            "revision": "18.04",
+            "title": "Fattibilità e ritorno dell'investimento · approfondimento",
+            "scenario": "Sensibilità di un progetto sintetico.",
+            "data": "Benefici 10.000/15.000/20.000 euro; costo 12.000.",
+            "tasks": [
+              "Costruisci tre scenari.",
+              "Calcola ROI di ciascuno e soglia pareggio.",
+              "Aggiungi costo 3.000; ricalcola senza arrotondare prima."
+            ],
+            "solution": "(15.000−12.000)/12.000=25%; con costo 15.000 il ROI è zero.",
+            "criteria": [
+              "Artefatto riproducibile e input dichiarati.",
+              "Controllo con esiti e casi limite.",
+              "Variante documentata e limiti espliciti."
+            ],
+            "template": "ID: b07s2\nArtefatto: Matrice sensibilità\nBrief / input / esecuzione / prove / variante / limiti:",
+            "interactive": {
+              "question": "ROI scenario base iniziale?",
+              "options": [
+                "25%",
+                "125%",
+                "−25%"
+              ],
+              "answer": 0,
+              "feedback": "(15.000−12.000)/12.000=25%; con costo 15.000 il ROI è zero."
+            }
+          }
         },
         {
           "id": "b07s3",
@@ -2334,7 +2390,35 @@
               ]
             }
           ],
-          "introduction": "La fattibilità indica se un progetto è realizzabile; il ritorno dell’investimento confronta benefici e costi. Un risparmio di ore deve giustificare spese e controlli. Oggi lo applichi a un risultato concreto: ROI: benefici netti rispetto a costi totali."
+          "introduction": "La fattibilità indica se un progetto è realizzabile; il ritorno dell’investimento confronta benefici e costi. Un risparmio di ore deve giustificare spese e controlli. Oggi lo applichi a un risultato concreto: ROI: benefici netti rispetto a costi totali.",
+          "practiceLab": {
+            "revision": "18.04",
+            "title": "Fattibilità e ritorno dell'investimento · pratica",
+            "scenario": "Decisione pilota su automazione inventata.",
+            "data": "Budget 5.000, beneficio 8.000, costo controllo 2.000 aggiuntivo al budget di progetto.",
+            "tasks": [
+              "Prepara nota con costo totale, ROI e rischi.",
+              "Distingui budget disponibile dal costo complessivo; identifica approvatore.",
+              "Beneficio osservato 6.000; proponi stop o revisione."
+            ],
+            "solution": "Costo 7.000, netto 1.000, ROI 14,29%; budget superato.",
+            "criteria": [
+              "Artefatto riproducibile e input dichiarati.",
+              "Controllo con esiti e casi limite.",
+              "Variante documentata e limiti espliciti."
+            ],
+            "template": "ID: b07s3\nArtefatto: Decision memo e stop\nBrief / input / esecuzione / prove / variante / limiti:",
+            "interactive": {
+              "question": "ROI previsto incluso controllo?",
+              "options": [
+                "60%",
+                "14,29% circa",
+                "−14,29%"
+              ],
+              "answer": 1,
+              "feedback": "Costo 7.000, netto 1.000, ROI 14,29%; budget superato."
+            }
+          }
         }
       ],
       "masterclass": {
@@ -2433,7 +2517,35 @@
               ]
             }
           ],
-          "introduction": "L’affidabilità riguarda la capacità di produrre risultati corretti e coerenti. Un report generato dall’AI può contenere errori: servono fonti e verifiche. Oggi parti dal significato del concetto e dalla sua utilità per il lavoro."
+          "introduction": "L’affidabilità riguarda la capacità di produrre risultati corretti e coerenti. Un report generato dall’AI può contenere errori: servono fonti e verifiche. Oggi parti dal significato del concetto e dalla sua utilità per il lavoro.",
+          "practiceLab": {
+            "revision": "18.04",
+            "title": "Rischi e output affidabili · studio",
+            "scenario": "Assistente fittizio risponde a richieste amministrative.",
+            "data": "20 risposte: 14 corrette, 4 errate, 2 non verificabili.",
+            "tasks": [
+              "Definisci le tre classi prima del test.",
+              "Calcola quota corretta sul totale; separa non verificabili.",
+              "Un errore è grave; definisci escalation."
+            ],
+            "solution": "14/20=70%; escludere due casi senza dichiararlo gonfia la metrica.",
+            "criteria": [
+              "Artefatto riproducibile e input dichiarati.",
+              "Controllo con esiti e casi limite.",
+              "Variante documentata e limiti espliciti."
+            ],
+            "template": "ID: b08s1\nArtefatto: Registro affidabilità\nBrief / input / esecuzione / prove / variante / limiti:",
+            "interactive": {
+              "question": "Quota corretta sul totale?",
+              "options": [
+                "70%",
+                "77,8% circa",
+                "90%"
+              ],
+              "answer": 0,
+              "feedback": "14/20=70%; escludere due casi senza dichiararlo gonfia la metrica."
+            }
+          }
         },
         {
           "id": "b08s2",
@@ -2527,7 +2639,35 @@
               ]
             }
           ],
-          "introduction": "L’affidabilità riguarda la capacità di produrre risultati corretti e coerenti. Un report generato dall’AI può contenere errori: servono fonti e verifiche. Oggi approfondisci il concetto, concentrandoti sui controlli e sulle decisioni che comporta."
+          "introduction": "L’affidabilità riguarda la capacità di produrre risultati corretti e coerenti. Un report generato dall’AI può contenere errori: servono fonti e verifiche. Oggi approfondisci il concetto, concentrandoti sui controlli e sulle decisioni che comporta.",
+          "practiceLab": {
+            "revision": "18.04",
+            "title": "Rischi e output affidabili · approfondimento",
+            "scenario": "Valutazione rischi su processi sintetici.",
+            "data": "Probabilità e impatto 1–5; A 2×5, B 4×2, C 1×3.",
+            "tasks": [
+              "Definisci matrice e escalation.",
+              "Ordina rischi e motiva gestione alto impatto.",
+              "Cambia probabilità A a 1; conserva escalation per gravità."
+            ],
+            "solution": "2×5=10; il punteggio non sostituisce l'analisi dell'impatto.",
+            "criteria": [
+              "Artefatto riproducibile e input dichiarati.",
+              "Controllo con esiti e casi limite.",
+              "Variante documentata e limiti espliciti."
+            ],
+            "template": "ID: b08s2\nArtefatto: Registro rischi\nBrief / input / esecuzione / prove / variante / limiti:",
+            "interactive": {
+              "question": "Punteggio maggiore iniziale?",
+              "options": [
+                "A (10)",
+                "B (8)",
+                "C (3)"
+              ],
+              "answer": 0,
+              "feedback": "2×5=10; il punteggio non sostituisce l'analisi dell'impatto."
+            }
+          }
         },
         {
           "id": "b08s3",
@@ -2608,7 +2748,35 @@
               ]
             }
           ],
-          "introduction": "L’affidabilità riguarda la capacità di produrre risultati corretti e coerenti. Un report generato dall’AI può contenere errori: servono fonti e verifiche. Oggi lo applichi a un risultato concreto: Registro rischi e test di accuratezza."
+          "introduction": "L’affidabilità riguarda la capacità di produrre risultati corretti e coerenti. Un report generato dall’AI può contenere errori: servono fonti e verifiche. Oggi lo applichi a un risultato concreto: Registro rischi e test di accuratezza.",
+          "practiceLab": {
+            "revision": "18.04",
+            "title": "Rischi e output affidabili · pratica",
+            "scenario": "Pilota classificatore demo con controllo umano.",
+            "data": "100 casi: 88 corretti, 7 errati, 5 incerti; minimo 90% sul totale.",
+            "tasks": [
+              "Definisci successo e gestione incerti.",
+              "Confronta con soglia; descrivi audit ed escalation.",
+              "Simula 92 corretti e un errore grave; non autorizzare rilascio automatico."
+            ],
+            "solution": "88/100=88%; gli incerti non sono successi.",
+            "criteria": [
+              "Artefatto riproducibile e input dichiarati.",
+              "Controllo con esiti e casi limite.",
+              "Variante documentata e limiti espliciti."
+            ],
+            "template": "ID: b08s3\nArtefatto: Piano qualità e stop\nBrief / input / esecuzione / prove / variante / limiti:",
+            "interactive": {
+              "question": "Il caso iniziale supera la soglia?",
+              "options": [
+                "Sì, escludendo incerti",
+                "No, 88% sul totale",
+                "Sì, 95%"
+              ],
+              "answer": 1,
+              "feedback": "88/100=88%; gli incerti non sono successi."
+            }
+          }
         }
       ],
       "masterclass": {
