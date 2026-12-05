@@ -2875,7 +2875,48 @@
               ]
             }
           ],
-          "introduction": "La governance è l’insieme di regole e responsabilità per usare l’AI. Stabilire chi approva un risultato e quali dati si possono condividere crea trasparenza. Oggi parti dal significato del concetto e dalla sua utilità per il lavoro."
+          "introduction": "La governance è l’insieme di regole e responsabilità per usare l’AI. Stabilire chi approva un risultato e quali dati si possono condividere crea trasparenza. Oggi parti dal significato del concetto e dalla sua utilità per il lavoro.",
+          "practiceLab": {
+            "revision": "18.05",
+            "title": "Fiducia, trasparenza e governance · studio",
+            "scenario": "Copertura governance — caso professionale sintetico.",
+            "data": "Processi con responsabile: 4; Processi censiti: 6.",
+            "tasks": [
+              "Assegna responsabilità e registra escalation.",
+              "Calcola il rapporto sul denominatore dichiarato e confronta con una variante.",
+              "Prova zero al denominatore e numeratore maggiore del totale; documenta limiti e decisione."
+            ],
+            "solution": "4/6 = 66.67%. Il rapporto non autorizza automaticamente decisioni o certificazioni.",
+            "criteria": [
+              "Input e denominatore documentati.",
+              "Risultato riproducibile e casi limite verificati.",
+              "Decisione motivata, limiti e revisione umana."
+            ],
+            "template": "ID: b09s1\nBrief / input / risultato / variante / prove / limiti / revisione",
+            "numeric": {
+              "labels": [
+                "Processi con responsabile",
+                "Processi censiti"
+              ],
+              "defaults": [
+                4,
+                6
+              ],
+              "metric": "Copertura governance"
+            },
+            "scenario2": {
+              "op": "product",
+              "labels": [
+                "Processi",
+                "Controlli per processo"
+              ],
+              "defaults": [
+                6,
+                2
+              ],
+              "metric": "Controlli da pianificare"
+            }
+          }
         },
         {
           "id": "b09s2",
@@ -2969,7 +3010,48 @@
               ]
             }
           ],
-          "introduction": "La governance è l’insieme di regole e responsabilità per usare l’AI. Stabilire chi approva un risultato e quali dati si possono condividere crea trasparenza. Oggi approfondisci il concetto, concentrandoti sui controlli e sulle decisioni che comporta."
+          "introduction": "La governance è l’insieme di regole e responsabilità per usare l’AI. Stabilire chi approva un risultato e quali dati si possono condividere crea trasparenza. Oggi approfondisci il concetto, concentrandoti sui controlli e sulle decisioni che comporta.",
+          "practiceLab": {
+            "revision": "18.05",
+            "title": "Fiducia, trasparenza e governance · approfondimento",
+            "scenario": "Trasparenza — caso professionale sintetico.",
+            "data": "Risposte con fonte verificata: 12; Risposte campionate: 15.",
+            "tasks": [
+              "Distingui fonte presente da fonte verificata; registra astensioni.",
+              "Calcola il rapporto sul denominatore dichiarato e confronta con una variante.",
+              "Prova zero al denominatore e numeratore maggiore del totale; documenta limiti e decisione."
+            ],
+            "solution": "12/15 = 80.00%. Il rapporto non autorizza automaticamente decisioni o certificazioni.",
+            "criteria": [
+              "Input e denominatore documentati.",
+              "Risultato riproducibile e casi limite verificati.",
+              "Decisione motivata, limiti e revisione umana."
+            ],
+            "template": "ID: b09s2\nBrief / input / risultato / variante / prove / limiti / revisione",
+            "numeric": {
+              "labels": [
+                "Risposte con fonte verificata",
+                "Risposte campionate"
+              ],
+              "defaults": [
+                12,
+                15
+              ],
+              "metric": "Trasparenza"
+            },
+            "scenario2": {
+              "op": "difference",
+              "labels": [
+                "Fonti dichiarate",
+                "Fonti verificate"
+              ],
+              "defaults": [
+                15,
+                12
+              ],
+              "metric": "Fonti da verificare"
+            }
+          }
         },
         {
           "id": "b09s3",
@@ -3050,7 +3132,48 @@
               ]
             }
           ],
-          "introduction": "La governance è l’insieme di regole e responsabilità per usare l’AI. Stabilire chi approva un risultato e quali dati si possono condividere crea trasparenza. Oggi lo applichi a un risultato concreto: Policy dati, accessi e responsabilità."
+          "introduction": "La governance è l’insieme di regole e responsabilità per usare l’AI. Stabilire chi approva un risultato e quali dati si possono condividere crea trasparenza. Oggi lo applichi a un risultato concreto: Policy dati, accessi e responsabilità.",
+          "practiceLab": {
+            "revision": "18.05",
+            "title": "Fiducia, trasparenza e governance · pratica",
+            "scenario": "Controllo umano — caso professionale sintetico.",
+            "data": "Casi revisionati: 8; Casi che richiedono revisione: 10.",
+            "tasks": [
+              "Definisci stop per casi critici e documenta decisioni.",
+              "Calcola il rapporto sul denominatore dichiarato e confronta con una variante.",
+              "Prova zero al denominatore e numeratore maggiore del totale; documenta limiti e decisione."
+            ],
+            "solution": "8/10 = 80.00%. Il rapporto non autorizza automaticamente decisioni o certificazioni.",
+            "criteria": [
+              "Input e denominatore documentati.",
+              "Risultato riproducibile e casi limite verificati.",
+              "Decisione motivata, limiti e revisione umana."
+            ],
+            "template": "ID: b09s3\nBrief / input / risultato / variante / prove / limiti / revisione",
+            "numeric": {
+              "labels": [
+                "Casi revisionati",
+                "Casi che richiedono revisione"
+              ],
+              "defaults": [
+                8,
+                10
+              ],
+              "metric": "Controllo umano"
+            },
+            "scenario2": {
+              "op": "gate",
+              "labels": [
+                "Casi critici aperti",
+                "Revisioni mancanti"
+              ],
+              "defaults": [
+                1,
+                2
+              ],
+              "metric": "Escalation necessaria"
+            }
+          }
         }
       ],
       "masterclass": {
@@ -3149,7 +3272,48 @@
               ]
             }
           ],
-          "introduction": "La gestione del cambiamento aiuta le persone ad adottare nuovi modi di lavorare. Formazione, ascolto e sperimentazione riducono difficoltà e resistenze. Oggi parti dal significato del concetto e dalla sua utilità per il lavoro."
+          "introduction": "La gestione del cambiamento aiuta le persone ad adottare nuovi modi di lavorare. Formazione, ascolto e sperimentazione riducono difficoltà e resistenze. Oggi parti dal significato del concetto e dalla sua utilità per il lavoro.",
+          "practiceLab": {
+            "revision": "18.05",
+            "title": "Gestione del cambiamento · studio",
+            "scenario": "Adozione — caso professionale sintetico.",
+            "data": "Utenti attivi: 30; Utenti eleggibili: 50.",
+            "tasks": [
+              "Definisci finestra temporale e distingui uso da beneficio.",
+              "Calcola il rapporto sul denominatore dichiarato e confronta con una variante.",
+              "Prova zero al denominatore e numeratore maggiore del totale; documenta limiti e decisione."
+            ],
+            "solution": "30/50 = 60.00%. Il rapporto non autorizza automaticamente decisioni o certificazioni.",
+            "criteria": [
+              "Input e denominatore documentati.",
+              "Risultato riproducibile e casi limite verificati.",
+              "Decisione motivata, limiti e revisione umana."
+            ],
+            "template": "ID: b10s1\nBrief / input / risultato / variante / prove / limiti / revisione",
+            "numeric": {
+              "labels": [
+                "Utenti attivi",
+                "Utenti eleggibili"
+              ],
+              "defaults": [
+                30,
+                50
+              ],
+              "metric": "Adozione"
+            },
+            "scenario2": {
+              "op": "difference",
+              "labels": [
+                "Utenti attivi dopo",
+                "Utenti attivi prima"
+              ],
+              "defaults": [
+                30,
+                20
+              ],
+              "metric": "Variazione utenti (con segno)"
+            }
+          }
         },
         {
           "id": "b10s2",
@@ -3243,7 +3407,48 @@
               ]
             }
           ],
-          "introduction": "La gestione del cambiamento aiuta le persone ad adottare nuovi modi di lavorare. Formazione, ascolto e sperimentazione riducono difficoltà e resistenze. Oggi approfondisci il concetto, concentrandoti sui controlli e sulle decisioni che comporta."
+          "introduction": "La gestione del cambiamento aiuta le persone ad adottare nuovi modi di lavorare. Formazione, ascolto e sperimentazione riducono difficoltà e resistenze. Oggi approfondisci il concetto, concentrandoti sui controlli e sulle decisioni che comporta.",
+          "practiceLab": {
+            "revision": "18.05",
+            "title": "Gestione del cambiamento · approfondimento",
+            "scenario": "Trasferimento competenze — caso professionale sintetico.",
+            "data": "Partecipanti con prova superata: 14; Partecipanti valutati: 20.",
+            "tasks": [
+              "Definisci prova osservabile e piano di recupero.",
+              "Calcola il rapporto sul denominatore dichiarato e confronta con una variante.",
+              "Prova zero al denominatore e numeratore maggiore del totale; documenta limiti e decisione."
+            ],
+            "solution": "14/20 = 70.00%. Il rapporto non autorizza automaticamente decisioni o certificazioni.",
+            "criteria": [
+              "Input e denominatore documentati.",
+              "Risultato riproducibile e casi limite verificati.",
+              "Decisione motivata, limiti e revisione umana."
+            ],
+            "template": "ID: b10s2\nBrief / input / risultato / variante / prove / limiti / revisione",
+            "numeric": {
+              "labels": [
+                "Partecipanti con prova superata",
+                "Partecipanti valutati"
+              ],
+              "defaults": [
+                14,
+                20
+              ],
+              "metric": "Trasferimento competenze"
+            },
+            "scenario2": {
+              "op": "product",
+              "labels": [
+                "Partecipanti da formare",
+                "Minuti per persona"
+              ],
+              "defaults": [
+                6,
+                30
+              ],
+              "metric": "Minuti di formazione"
+            }
+          }
         },
         {
           "id": "b10s3",
@@ -3324,7 +3529,48 @@
               ]
             }
           ],
-          "introduction": "La gestione del cambiamento aiuta le persone ad adottare nuovi modi di lavorare. Formazione, ascolto e sperimentazione riducono difficoltà e resistenze. Oggi lo applichi a un risultato concreto: Piano adozione e formazione del personale."
+          "introduction": "La gestione del cambiamento aiuta le persone ad adottare nuovi modi di lavorare. Formazione, ascolto e sperimentazione riducono difficoltà e resistenze. Oggi lo applichi a un risultato concreto: Piano adozione e formazione del personale.",
+          "practiceLab": {
+            "revision": "18.05",
+            "title": "Gestione del cambiamento · pratica",
+            "scenario": "Avanzamento cambiamento — caso professionale sintetico.",
+            "data": "Azioni concluse: 6; Azioni pianificate: 8.",
+            "tasks": [
+              "Registra dipendenze, responsabili e rischi residui.",
+              "Calcola il rapporto sul denominatore dichiarato e confronta con una variante.",
+              "Prova zero al denominatore e numeratore maggiore del totale; documenta limiti e decisione."
+            ],
+            "solution": "6/8 = 75.00%. Il rapporto non autorizza automaticamente decisioni o certificazioni.",
+            "criteria": [
+              "Input e denominatore documentati.",
+              "Risultato riproducibile e casi limite verificati.",
+              "Decisione motivata, limiti e revisione umana."
+            ],
+            "template": "ID: b10s3\nBrief / input / risultato / variante / prove / limiti / revisione",
+            "numeric": {
+              "labels": [
+                "Azioni concluse",
+                "Azioni pianificate"
+              ],
+              "defaults": [
+                6,
+                8
+              ],
+              "metric": "Avanzamento cambiamento"
+            },
+            "scenario2": {
+              "op": "union",
+              "labels": [
+                "Azioni aperte",
+                "Nuove azioni"
+              ],
+              "defaults": [
+                2,
+                3
+              ],
+              "metric": "Carico residuo"
+            }
+          }
         }
       ],
       "masterclass": {

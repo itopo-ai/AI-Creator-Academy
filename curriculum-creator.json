@@ -4634,7 +4634,48 @@
               ]
             }
           ],
-          "introduction": "Un repository è uno spazio che conserva i file di un progetto e la loro storia. Git permette di sapere cosa è cambiato e recuperare versioni precedenti."
+          "introduction": "Un repository è uno spazio che conserva i file di un progetto e la loro storia. Git permette di sapere cosa è cambiato e recuperare versioni precedenti.",
+          "practiceLab": {
+            "revision": "18.05",
+            "title": "Repository",
+            "scenario": "Copertura inventario — caso professionale sintetico.",
+            "data": "File inventariati: 9; File attesi: 10.",
+            "tasks": [
+              "Documenta file mancanti e verifica che i segreti siano esclusi.",
+              "Calcola il rapporto sul denominatore dichiarato e confronta con una variante.",
+              "Prova zero al denominatore e numeratore maggiore del totale; documenta limiti e decisione."
+            ],
+            "solution": "9/10 = 90.00%. Il rapporto non autorizza automaticamente decisioni o certificazioni.",
+            "criteria": [
+              "Input e denominatore documentati.",
+              "Risultato riproducibile e casi limite verificati.",
+              "Decisione motivata, limiti e revisione umana."
+            ],
+            "template": "ID: cr-w09s1\nBrief / input / risultato / variante / prove / limiti / revisione",
+            "numeric": {
+              "labels": [
+                "File inventariati",
+                "File attesi"
+              ],
+              "defaults": [
+                9,
+                10
+              ],
+              "metric": "Copertura inventario"
+            },
+            "scenario2": {
+              "op": "difference",
+              "labels": [
+                "File attesi",
+                "File presenti"
+              ],
+              "defaults": [
+                10,
+                9
+              ],
+              "metric": "File mancanti"
+            }
+          }
         },
         {
           "id": "cr-w09s2",
@@ -4721,7 +4762,48 @@
               ]
             }
           ],
-          "introduction": "Un commit è una registrazione delle modifiche apportate ai file. Come una fotografia del progetto, permette di documentare una correzione e ritrovarla in seguito."
+          "introduction": "Un commit è una registrazione delle modifiche apportate ai file. Come una fotografia del progetto, permette di documentare una correzione e ritrovarla in seguito.",
+          "practiceLab": {
+            "revision": "18.05",
+            "title": "Commit",
+            "scenario": "Copertura test del commit — caso professionale sintetico.",
+            "data": "Test superati: 7; Test eseguiti: 8.",
+            "tasks": [
+              "Descrivi modifica atomica e verifica diff prima del commit.",
+              "Calcola il rapporto sul denominatore dichiarato e confronta con una variante.",
+              "Prova zero al denominatore e numeratore maggiore del totale; documenta limiti e decisione."
+            ],
+            "solution": "7/8 = 87.50%. Il rapporto non autorizza automaticamente decisioni o certificazioni.",
+            "criteria": [
+              "Input e denominatore documentati.",
+              "Risultato riproducibile e casi limite verificati.",
+              "Decisione motivata, limiti e revisione umana."
+            ],
+            "template": "ID: cr-w09s2\nBrief / input / risultato / variante / prove / limiti / revisione",
+            "numeric": {
+              "labels": [
+                "Test superati",
+                "Test eseguiti"
+              ],
+              "defaults": [
+                7,
+                8
+              ],
+              "metric": "Copertura test del commit"
+            },
+            "scenario2": {
+              "op": "gate",
+              "labels": [
+                "Test falliti",
+                "Segreti rilevati"
+              ],
+              "defaults": [
+                1,
+                0
+              ],
+              "metric": "Blocco commit"
+            }
+          }
         },
         {
           "id": "cr-w09s3",
@@ -4808,7 +4890,48 @@
               ]
             }
           ],
-          "introduction": "Un branch è una linea di lavoro separata. Puoi sperimentare una nuova grafica senza modificare subito la versione principale dell’app."
+          "introduction": "Un branch è una linea di lavoro separata. Puoi sperimentare una nuova grafica senza modificare subito la versione principale dell’app.",
+          "practiceLab": {
+            "revision": "18.05",
+            "title": "Branch",
+            "scenario": "Risoluzione conflitti — caso professionale sintetico.",
+            "data": "Conflitti risolti: 2; Conflitti rilevati: 3.",
+            "tasks": [
+              "Confronta branch e documenta risoluzioni senza perdere modifiche.",
+              "Calcola il rapporto sul denominatore dichiarato e confronta con una variante.",
+              "Prova zero al denominatore e numeratore maggiore del totale; documenta limiti e decisione."
+            ],
+            "solution": "2/3 = 66.67%. Il rapporto non autorizza automaticamente decisioni o certificazioni.",
+            "criteria": [
+              "Input e denominatore documentati.",
+              "Risultato riproducibile e casi limite verificati.",
+              "Decisione motivata, limiti e revisione umana."
+            ],
+            "template": "ID: cr-w09s3\nBrief / input / risultato / variante / prove / limiti / revisione",
+            "numeric": {
+              "labels": [
+                "Conflitti risolti",
+                "Conflitti rilevati"
+              ],
+              "defaults": [
+                2,
+                3
+              ],
+              "metric": "Risoluzione conflitti"
+            },
+            "scenario2": {
+              "op": "union",
+              "labels": [
+                "File solo ramo A",
+                "File solo ramo B"
+              ],
+              "defaults": [
+                4,
+                3
+              ],
+              "metric": "File distinti da integrare"
+            }
+          }
         },
         {
           "id": "cr-w09s4",
@@ -4895,7 +5018,48 @@
               ]
             }
           ],
-          "introduction": "Una pull request propone di integrare modifiche da un branch in un altro. Serve a esaminare il codice e discutere eventuali problemi prima di unirlo."
+          "introduction": "Una pull request propone di integrare modifiche da un branch in un altro. Serve a esaminare il codice e discutere eventuali problemi prima di unirlo.",
+          "practiceLab": {
+            "revision": "18.05",
+            "title": "Pull request",
+            "scenario": "Copertura revisione PR — caso professionale sintetico.",
+            "data": "Controlli superati: 7; Controlli richiesti: 8.",
+            "tasks": [
+              "Richiedi revisione umana anche con tutti i controlli superati.",
+              "Calcola il rapporto sul denominatore dichiarato e confronta con una variante.",
+              "Prova zero al denominatore e numeratore maggiore del totale; documenta limiti e decisione."
+            ],
+            "solution": "7/8 = 87.50%. Il rapporto non autorizza automaticamente decisioni o certificazioni.",
+            "criteria": [
+              "Input e denominatore documentati.",
+              "Risultato riproducibile e casi limite verificati.",
+              "Decisione motivata, limiti e revisione umana."
+            ],
+            "template": "ID: cr-w09s4\nBrief / input / risultato / variante / prove / limiti / revisione",
+            "numeric": {
+              "labels": [
+                "Controlli superati",
+                "Controlli richiesti"
+              ],
+              "defaults": [
+                7,
+                8
+              ],
+              "metric": "Copertura revisione PR"
+            },
+            "scenario2": {
+              "op": "gate",
+              "labels": [
+                "Controlli falliti",
+                "Revisioni mancanti"
+              ],
+              "defaults": [
+                1,
+                1
+              ],
+              "metric": "Blocco merge"
+            }
+          }
         },
         {
           "id": "cr-w09s5",
@@ -4982,7 +5146,48 @@
               ]
             }
           ],
-          "introduction": "Una release identifica una versione del prodotto pronta per essere distribuita. Un numero di versione e un elenco delle modifiche aiutano a capire cosa si sta installando."
+          "introduction": "Una release identifica una versione del prodotto pronta per essere distribuita. Un numero di versione e un elenco delle modifiche aiutano a capire cosa si sta installando.",
+          "practiceLab": {
+            "revision": "18.05",
+            "title": "Release",
+            "scenario": "Integrità release — caso professionale sintetico.",
+            "data": "Asset verificati: 9; Asset previsti: 9.",
+            "tasks": [
+              "Prepara manifest e piano di rollback; verifica le impronte reali separatamente.",
+              "Calcola il rapporto sul denominatore dichiarato e confronta con una variante.",
+              "Prova zero al denominatore e numeratore maggiore del totale; documenta limiti e decisione."
+            ],
+            "solution": "9/9 = 100.00%. Il rapporto non autorizza automaticamente decisioni o certificazioni.",
+            "criteria": [
+              "Input e denominatore documentati.",
+              "Risultato riproducibile e casi limite verificati.",
+              "Decisione motivata, limiti e revisione umana."
+            ],
+            "template": "ID: cr-w09s5\nBrief / input / risultato / variante / prove / limiti / revisione",
+            "numeric": {
+              "labels": [
+                "Asset verificati",
+                "Asset previsti"
+              ],
+              "defaults": [
+                9,
+                9
+              ],
+              "metric": "Integrità release"
+            },
+            "scenario2": {
+              "op": "gate",
+              "labels": [
+                "Impronte discordanti",
+                "Asset mancanti"
+              ],
+              "defaults": [
+                0,
+                1
+              ],
+              "metric": "Blocco release"
+            }
+          }
         }
       ],
       "masterclass": {
@@ -5083,7 +5288,48 @@
               ]
             }
           ],
-          "introduction": "Uno script Python è un programma che esegue una sequenza di operazioni. Può rinominare molti file automaticamente invece di farlo a mano."
+          "introduction": "Uno script Python è un programma che esegue una sequenza di operazioni. Può rinominare molti file automaticamente invece di farlo a mano.",
+          "practiceLab": {
+            "revision": "18.05",
+            "title": "Script",
+            "scenario": "Copertura script — caso professionale sintetico.",
+            "data": "Record elaborati: 18; Record ricevuti: 20.",
+            "tasks": [
+              "Progetta uno script ripetibile e registra record scartati.",
+              "Calcola il rapporto sul denominatore dichiarato e confronta con una variante.",
+              "Prova zero al denominatore e numeratore maggiore del totale; documenta limiti e decisione."
+            ],
+            "solution": "18/20 = 90.00%. Il rapporto non autorizza automaticamente decisioni o certificazioni.",
+            "criteria": [
+              "Input e denominatore documentati.",
+              "Risultato riproducibile e casi limite verificati.",
+              "Decisione motivata, limiti e revisione umana."
+            ],
+            "template": "ID: cr-w10s1\nBrief / input / risultato / variante / prove / limiti / revisione",
+            "numeric": {
+              "labels": [
+                "Record elaborati",
+                "Record ricevuti"
+              ],
+              "defaults": [
+                18,
+                20
+              ],
+              "metric": "Copertura script"
+            },
+            "scenario2": {
+              "op": "product",
+              "labels": [
+                "Record",
+                "Millisecondi per record"
+              ],
+              "defaults": [
+                20,
+                15
+              ],
+              "metric": "Tempo stimato (ms)"
+            }
+          }
         },
         {
           "id": "cr-w10s2",
@@ -5170,7 +5416,48 @@
               ]
             }
           ],
-          "introduction": "I dati sono informazioni che un programma può leggere e trasformare. Un elenco di vendite può diventare un totale per mese attraverso poche operazioni."
+          "introduction": "I dati sono informazioni che un programma può leggere e trasformare. Un elenco di vendite può diventare un totale per mese attraverso poche operazioni.",
+          "practiceLab": {
+            "revision": "18.05",
+            "title": "Dati",
+            "scenario": "Qualità dati — caso professionale sintetico.",
+            "data": "Record validi: 17; Record totali: 20.",
+            "tasks": [
+              "Definisci schema e motivi di esclusione senza alterare la fonte.",
+              "Calcola il rapporto sul denominatore dichiarato e confronta con una variante.",
+              "Prova zero al denominatore e numeratore maggiore del totale; documenta limiti e decisione."
+            ],
+            "solution": "17/20 = 85.00%. Il rapporto non autorizza automaticamente decisioni o certificazioni.",
+            "criteria": [
+              "Input e denominatore documentati.",
+              "Risultato riproducibile e casi limite verificati.",
+              "Decisione motivata, limiti e revisione umana."
+            ],
+            "template": "ID: cr-w10s2\nBrief / input / risultato / variante / prove / limiti / revisione",
+            "numeric": {
+              "labels": [
+                "Record validi",
+                "Record totali"
+              ],
+              "defaults": [
+                17,
+                20
+              ],
+              "metric": "Qualità dati"
+            },
+            "scenario2": {
+              "op": "difference",
+              "labels": [
+                "Record totali",
+                "Duplicati"
+              ],
+              "defaults": [
+                20,
+                3
+              ],
+              "metric": "Record unici"
+            }
+          }
         },
         {
           "id": "cr-w10s3",
@@ -5257,7 +5544,48 @@
               ]
             }
           ],
-          "introduction": "Una funzione Python raggruppa istruzioni; un test controlla che produca il risultato atteso. Verificare una funzione di somma con valori noti evita errori nascosti."
+          "introduction": "Una funzione Python raggruppa istruzioni; un test controlla che produca il risultato atteso. Verificare una funzione di somma con valori noti evita errori nascosti.",
+          "practiceLab": {
+            "revision": "18.05",
+            "title": "Funzioni e test",
+            "scenario": "Copertura test — caso professionale sintetico.",
+            "data": "Test superati: 5; Test previsti: 6.",
+            "tasks": [
+              "Scrivi funzione pura e test di confine; distingui copertura casi da copertura codice.",
+              "Calcola il rapporto sul denominatore dichiarato e confronta con una variante.",
+              "Prova zero al denominatore e numeratore maggiore del totale; documenta limiti e decisione."
+            ],
+            "solution": "5/6 = 83.33%. Il rapporto non autorizza automaticamente decisioni o certificazioni.",
+            "criteria": [
+              "Input e denominatore documentati.",
+              "Risultato riproducibile e casi limite verificati.",
+              "Decisione motivata, limiti e revisione umana."
+            ],
+            "template": "ID: cr-w10s3\nBrief / input / risultato / variante / prove / limiti / revisione",
+            "numeric": {
+              "labels": [
+                "Test superati",
+                "Test previsti"
+              ],
+              "defaults": [
+                5,
+                6
+              ],
+              "metric": "Copertura test"
+            },
+            "scenario2": {
+              "op": "product",
+              "labels": [
+                "Casi per funzione",
+                "Funzioni"
+              ],
+              "defaults": [
+                6,
+                3
+              ],
+              "metric": "Casi pianificati"
+            }
+          }
         },
         {
           "id": "cr-w10s4",
@@ -5344,7 +5672,48 @@
               ]
             }
           ],
-          "introduction": "Gestire gli errori significa prevedere cosa succede quando un’operazione fallisce. Se manca un file, un messaggio chiaro è più utile di un programma che si blocca."
+          "introduction": "Gestire gli errori significa prevedere cosa succede quando un’operazione fallisce. Se manca un file, un messaggio chiaro è più utile di un programma che si blocca.",
+          "practiceLab": {
+            "revision": "18.05",
+            "title": "Errori",
+            "scenario": "Gestione errori — caso professionale sintetico.",
+            "data": "Errori gestiti: 3; Errori osservati: 4.",
+            "tasks": [
+              "Distingui errori recuperabili e bloccanti; evita eccezioni silenziose.",
+              "Calcola il rapporto sul denominatore dichiarato e confronta con una variante.",
+              "Prova zero al denominatore e numeratore maggiore del totale; documenta limiti e decisione."
+            ],
+            "solution": "3/4 = 75.00%. Il rapporto non autorizza automaticamente decisioni o certificazioni.",
+            "criteria": [
+              "Input e denominatore documentati.",
+              "Risultato riproducibile e casi limite verificati.",
+              "Decisione motivata, limiti e revisione umana."
+            ],
+            "template": "ID: cr-w10s4\nBrief / input / risultato / variante / prove / limiti / revisione",
+            "numeric": {
+              "labels": [
+                "Errori gestiti",
+                "Errori osservati"
+              ],
+              "defaults": [
+                3,
+                4
+              ],
+              "metric": "Gestione errori"
+            },
+            "scenario2": {
+              "op": "gate",
+              "labels": [
+                "Errori bloccanti",
+                "Errori non gestiti"
+              ],
+              "defaults": [
+                0,
+                2
+              ],
+              "metric": "Blocco elaborazione"
+            }
+          }
         },
         {
           "id": "cr-w10s5",
@@ -5431,7 +5800,48 @@
               ]
             }
           ],
-          "introduction": "Una utility è un piccolo strumento per risolvere un compito ricorrente. Un convertitore di file può far risparmiare tempo ogni giorno."
+          "introduction": "Una utility è un piccolo strumento per risolvere un compito ricorrente. Un convertitore di file può far risparmiare tempo ogni giorno.",
+          "practiceLab": {
+            "revision": "18.05",
+            "title": "Utility",
+            "scenario": "Conformità utility — caso professionale sintetico.",
+            "data": "Output conformi: 8; Output attesi: 10.",
+            "tasks": [
+              "Definisci contratto input/output e verifica ripetibilità.",
+              "Calcola il rapporto sul denominatore dichiarato e confronta con una variante.",
+              "Prova zero al denominatore e numeratore maggiore del totale; documenta limiti e decisione."
+            ],
+            "solution": "8/10 = 80.00%. Il rapporto non autorizza automaticamente decisioni o certificazioni.",
+            "criteria": [
+              "Input e denominatore documentati.",
+              "Risultato riproducibile e casi limite verificati.",
+              "Decisione motivata, limiti e revisione umana."
+            ],
+            "template": "ID: cr-w10s5\nBrief / input / risultato / variante / prove / limiti / revisione",
+            "numeric": {
+              "labels": [
+                "Output conformi",
+                "Output attesi"
+              ],
+              "defaults": [
+                8,
+                10
+              ],
+              "metric": "Conformità utility"
+            },
+            "scenario2": {
+              "op": "difference",
+              "labels": [
+                "Output attesi",
+                "Output conformi"
+              ],
+              "defaults": [
+                10,
+                8
+              ],
+              "metric": "Output da correggere"
+            }
+          }
         }
       ],
       "masterclass": {
