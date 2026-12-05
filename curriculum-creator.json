@@ -5942,7 +5942,62 @@
               ]
             }
           ],
-          "introduction": "Uno schema dati descrive come sono organizzate le informazioni. Una tabella clienti e una tabella ordini possono essere collegate tramite un identificativo."
+          "introduction": "Uno schema dati descrive come sono organizzate le informazioni. Una tabella clienti e una tabella ordini possono essere collegate tramite un identificativo.",
+          "practiceLab": {
+            "revision": "18.06",
+            "title": "Schema relazionale e integrità",
+            "scenario": "Ordini O1→C1, O2→C9; clienti C1,C2. C9 è assente.",
+            "data": "Dataset interamente sintetico. Valori iniziali: Ordini: 2; riferimenti validi: 1.",
+            "tasks": [
+              "Costruisci DDL, dati e test di inserimento. Descrivi ipotesi e precondizioni.",
+              "Esegui le tre decisioni nel simulatore e giustifica gli esiti; varia almeno un input numerico e registra il risultato.",
+              "Prova un caso limite o negativo, salva le evidenze e annota limiti e responsabile della revisione."
+            ],
+            "solution": "Una FK evita riferimenti orfani; la migrazione va provata su dati sintetici. Confronta il risultato numerico con il simulatore e motiva ogni decisione rispetto al caso, non al solo punteggio.",
+            "criteria": [
+              "Artefatto specifico e dati riproducibili",
+              "Decisioni motivate e almeno una variante numerica verificata",
+              "Caso negativo, limiti e revisione documentati"
+            ],
+            "template": "DDL, dati e test di inserimento\nIpotesi | Input | Decisione | Output | Test negativo | Limite | Responsabile | Esito revisione",
+            "simulation186": {
+              "title": "Schema relazionale e integrità",
+              "context": "Ordini O1→C1, O2→C9; clienti C1,C2. C9 è assente.",
+              "decisions": [
+                {
+                  "options": [
+                    "Vincolo FK: respingi O2",
+                    "Accetta O2 senza controllo"
+                  ],
+                  "correct": 0
+                },
+                {
+                  "options": [
+                    "Nome cliente come chiave",
+                    "Identità: chiave stabile"
+                  ],
+                  "correct": 1
+                },
+                {
+                  "options": [
+                    "Migrazione: prova su copia",
+                    "Aggiorna direttamente produzione"
+                  ],
+                  "correct": 0
+                }
+              ],
+              "op": "orphan",
+              "labels": [
+                "Ordini",
+                "riferimenti validi"
+              ],
+              "defaults": [
+                2,
+                1
+              ],
+              "explanation": "Una FK evita riferimenti orfani; la migrazione va provata su dati sintetici."
+            }
+          }
         },
         {
           "id": "cr-w11s2",
@@ -6029,7 +6084,64 @@
               ]
             }
           ],
-          "introduction": "Una query è una richiesta rivolta a un database. Puoi chiedere tutti gli ordini di un mese senza scorrere manualmente ogni riga."
+          "introduction": "Una query è una richiesta rivolta a un database. Puoi chiedere tutti gli ordini di un mese senza scorrere manualmente ogni riga.",
+          "practiceLab": {
+            "revision": "18.06",
+            "title": "Query e cardinalità",
+            "scenario": "Tre ordini: C1 30, C1 20, C2 40; C3 senza ordini.",
+            "data": "Dataset interamente sintetico. Valori iniziali: Ordine A: 30; ordine B: 20; ordine C: 40.",
+            "tasks": [
+              "Costruisci SQL parametrizzato e output atteso. Descrivi ipotesi e precondizioni.",
+              "Esegui le tre decisioni nel simulatore e giustifica gli esiti; varia almeno un input numerico e registra il risultato.",
+              "Prova un caso limite o negativo, salva le evidenze e annota limiti e responsabile della revisione."
+            ],
+            "solution": "C1=50, C2=40, C3=0; LEFT JOIN conserva C3 e parametri evitano interpolazione. Confronta il risultato numerico con il simulatore e motiva ogni decisione rispetto al caso, non al solo punteggio.",
+            "criteria": [
+              "Artefatto specifico e dati riproducibili",
+              "Decisioni motivate e almeno una variante numerica verificata",
+              "Caso negativo, limiti e revisione documentati"
+            ],
+            "template": "SQL parametrizzato e output atteso\nIpotesi | Input | Decisione | Output | Test negativo | Limite | Responsabile | Esito revisione",
+            "simulation186": {
+              "title": "Query e cardinalità",
+              "context": "Tre ordini: C1 30, C1 20, C2 40; C3 senza ordini.",
+              "decisions": [
+                {
+                  "options": [
+                    "Somma globale",
+                    "Aggregazione: GROUP BY cliente"
+                  ],
+                  "correct": 1
+                },
+                {
+                  "options": [
+                    "Clienti senza ordini: LEFT JOIN",
+                    "INNER JOIN"
+                  ],
+                  "correct": 0
+                },
+                {
+                  "options": [
+                    "Concatenazione stringhe",
+                    "Filtro utente: parametro SQL"
+                  ],
+                  "correct": 1
+                }
+              ],
+              "op": "sum",
+              "labels": [
+                "Ordine A",
+                "ordine B",
+                "ordine C"
+              ],
+              "defaults": [
+                30,
+                20,
+                40
+              ],
+              "explanation": "C1=50, C2=40, C3=0; LEFT JOIN conserva C3 e parametri evitano interpolazione."
+            }
+          }
         },
         {
           "id": "cr-w11s3",
@@ -6116,7 +6228,62 @@
               ]
             }
           ],
-          "introduction": "Il login verifica l’identità di chi accede a un’app. Serve a collegare informazioni e azioni alla persona corretta, senza confondere identità e permessi."
+          "introduction": "Il login verifica l’identità di chi accede a un’app. Serve a collegare informazioni e azioni alla persona corretta, senza confondere identità e permessi.",
+          "practiceLab": {
+            "revision": "18.06",
+            "title": "Accesso e sessioni",
+            "scenario": "Login sintetico con password errata, sessione scaduta e account valido.",
+            "data": "Dataset interamente sintetico. Valori iniziali: Casi verificati: 3; casi previsti: 3.",
+            "tasks": [
+              "Costruisci Matrice accessi e scadenza. Descrivi ipotesi e precondizioni.",
+              "Esegui le tre decisioni nel simulatore e giustifica gli esiti; varia almeno un input numerico e registra il risultato.",
+              "Prova un caso limite o negativo, salva le evidenze e annota limiti e responsabile della revisione."
+            ],
+            "solution": "Le decisioni riducono esposizione e accessi dopo scadenza; non sono un sistema di autenticazione reale. Confronta il risultato numerico con il simulatore e motiva ogni decisione rispetto al caso, non al solo punteggio.",
+            "criteria": [
+              "Artefatto specifico e dati riproducibili",
+              "Decisioni motivate e almeno una variante numerica verificata",
+              "Caso negativo, limiti e revisione documentati"
+            ],
+            "template": "Matrice accessi e scadenza\nIpotesi | Input | Decisione | Output | Test negativo | Limite | Responsabile | Esito revisione",
+            "simulation186": {
+              "title": "Accesso e sessioni",
+              "context": "Login sintetico con password errata, sessione scaduta e account valido.",
+              "decisions": [
+                {
+                  "options": [
+                    "Password: hash con salt",
+                    "Testo in chiaro"
+                  ],
+                  "correct": 0
+                },
+                {
+                  "options": [
+                    "Mantieni accesso",
+                    "Sessione scaduta: nega e riautentica"
+                  ],
+                  "correct": 1
+                },
+                {
+                  "options": [
+                    "Errore login: messaggio generico",
+                    "Rivela account esistente"
+                  ],
+                  "correct": 0
+                }
+              ],
+              "op": "coverage",
+              "labels": [
+                "Casi verificati",
+                "casi previsti"
+              ],
+              "defaults": [
+                3,
+                3
+              ],
+              "explanation": "Le decisioni riducono esposizione e accessi dopo scadenza; non sono un sistema di autenticazione reale."
+            }
+          }
         },
         {
           "id": "cr-w11s4",
@@ -6203,7 +6370,62 @@
               ]
             }
           ],
-          "introduction": "RLS significa sicurezza a livello di riga: il database decide quali record ciascun utente può leggere o modificare. Un cliente deve vedere i propri ordini, non quelli altrui."
+          "introduction": "RLS significa sicurezza a livello di riga: il database decide quali record ciascun utente può leggere o modificare. Un cliente deve vedere i propri ordini, non quelli altrui.",
+          "practiceLab": {
+            "revision": "18.06",
+            "title": "Policy di accesso alle righe",
+            "scenario": "Alice possiede R1, Bruno R2; utente anonimo non possiede righe.",
+            "data": "Dataset interamente sintetico. Valori iniziali: Test autorizzazione superati: 4; test totali: 6.",
+            "tasks": [
+              "Costruisci Matrice soggetto-azione-risorsa. Descrivi ipotesi e precondizioni.",
+              "Esegui le tre decisioni nel simulatore e giustifica gli esiti; varia almeno un input numerico e registra il risultato.",
+              "Prova un caso limite o negativo, salva le evidenze e annota limiti e responsabile della revisione."
+            ],
+            "solution": "L'autorizzazione deve essere applicata lato dati; il client non è un confine di sicurezza. Confronta il risultato numerico con il simulatore e motiva ogni decisione rispetto al caso, non al solo punteggio.",
+            "criteria": [
+              "Artefatto specifico e dati riproducibili",
+              "Decisioni motivate e almeno una variante numerica verificata",
+              "Caso negativo, limiti e revisione documentati"
+            ],
+            "template": "Matrice soggetto-azione-risorsa\nIpotesi | Input | Decisione | Output | Test negativo | Limite | Responsabile | Esito revisione",
+            "simulation186": {
+              "title": "Policy di accesso alle righe",
+              "context": "Alice possiede R1, Bruno R2; utente anonimo non possiede righe.",
+              "decisions": [
+                {
+                  "options": [
+                    "Consenti",
+                    "Alice su R2: nega"
+                  ],
+                  "correct": 1
+                },
+                {
+                  "options": [
+                    "Anonimo: nega",
+                    "Consenti lettura"
+                  ],
+                  "correct": 0
+                },
+                {
+                  "options": [
+                    "Solo nascondi pulsante",
+                    "Controllo: policy server per proprietario"
+                  ],
+                  "correct": 1
+                }
+              ],
+              "op": "coverage",
+              "labels": [
+                "Test autorizzazione superati",
+                "test totali"
+              ],
+              "defaults": [
+                4,
+                6
+              ],
+              "explanation": "L'autorizzazione deve essere applicata lato dati; il client non è un confine di sicurezza."
+            }
+          }
         },
         {
           "id": "cr-w11s5",
@@ -6290,7 +6512,62 @@
               ]
             }
           ],
-          "introduction": "Un’app dati permette di consultare e modificare informazioni conservate in un database. Un inventario con ricerca e aggiornamento delle quantità ne è un esempio."
+          "introduction": "Un’app dati permette di consultare e modificare informazioni conservate in un database. Un inventario con ricerca e aggiornamento delle quantità ne è un esempio.",
+          "practiceLab": {
+            "revision": "18.06",
+            "title": "Progetto dati multiutente",
+            "scenario": "Mini-app ordini: creare, leggere, aggiornare, cancellare con due utenti fittizi.",
+            "data": "Dataset interamente sintetico. Valori iniziali: Test superati: 10; test totali: 12.",
+            "tasks": [
+              "Costruisci Prototipo CRUD, schema, matrice RLS e prove. Descrivi ipotesi e precondizioni.",
+              "Esegui le tre decisioni nel simulatore e giustifica gli esiti; varia almeno un input numerico e registra il risultato.",
+              "Prova un caso limite o negativo, salva le evidenze e annota limiti e responsabile della revisione."
+            ],
+            "solution": "Un CRUD non è pronto se un utente può operare su risorse altrui. Confronta il risultato numerico con il simulatore e motiva ogni decisione rispetto al caso, non al solo punteggio.",
+            "criteria": [
+              "Artefatto specifico e dati riproducibili",
+              "Decisioni motivate e almeno una variante numerica verificata",
+              "Caso negativo, limiti e revisione documentati"
+            ],
+            "template": "Prototipo CRUD, schema, matrice RLS e prove\nIpotesi | Input | Decisione | Output | Test negativo | Limite | Responsabile | Esito revisione",
+            "simulation186": {
+              "title": "Progetto dati multiutente",
+              "context": "Mini-app ordini: creare, leggere, aggiornare, cancellare con due utenti fittizi.",
+              "decisions": [
+                {
+                  "options": [
+                    "Modello: ordini con owner_id",
+                    "Tabella condivisa senza owner"
+                  ],
+                  "correct": 0
+                },
+                {
+                  "options": [
+                    "Fidati del client",
+                    "Aggiornamento: valida proprietà"
+                  ],
+                  "correct": 1
+                },
+                {
+                  "options": [
+                    "Rilascio: test CRUD e accessi incrociati",
+                    "Solo percorso felice"
+                  ],
+                  "correct": 0
+                }
+              ],
+              "op": "coverage",
+              "labels": [
+                "Test superati",
+                "test totali"
+              ],
+              "defaults": [
+                10,
+                12
+              ],
+              "explanation": "Un CRUD non è pronto se un utente può operare su risorse altrui."
+            }
+          }
         }
       ],
       "masterclass": {
@@ -6391,7 +6668,62 @@
               ]
             }
           ],
-          "introduction": "HTTP è il protocollo con cui browser e server scambiano richieste e risposte. Quando apri una pagina, il browser chiede una risorsa e riceve un risultato o un errore."
+          "introduction": "HTTP è il protocollo con cui browser e server scambiano richieste e risposte. Quando apri una pagina, il browser chiede una risorsa e riceve un risultato o un errore.",
+          "practiceLab": {
+            "revision": "18.06",
+            "title": "Contratto HTTP",
+            "scenario": "GET /orders, POST /orders, token scaduto, risorsa assente.",
+            "data": "Dataset interamente sintetico. Valori iniziali: Risposte conformi: 3; risposte provate: 4.",
+            "tasks": [
+              "Costruisci Tabella metodo-status-payload. Descrivi ipotesi e precondizioni.",
+              "Esegui le tre decisioni nel simulatore e giustifica gli esiti; varia almeno un input numerico e registra il risultato.",
+              "Prova un caso limite o negativo, salva le evidenze e annota limiti e responsabile della revisione."
+            ],
+            "solution": "Il contratto distingue autenticazione, assenza e creazione; documentare il comportamento effettivo. Confronta il risultato numerico con il simulatore e motiva ogni decisione rispetto al caso, non al solo punteggio.",
+            "criteria": [
+              "Artefatto specifico e dati riproducibili",
+              "Decisioni motivate e almeno una variante numerica verificata",
+              "Caso negativo, limiti e revisione documentati"
+            ],
+            "template": "Tabella metodo-status-payload\nIpotesi | Input | Decisione | Output | Test negativo | Limite | Responsabile | Esito revisione",
+            "simulation186": {
+              "title": "Contratto HTTP",
+              "context": "GET /orders, POST /orders, token scaduto, risorsa assente.",
+              "decisions": [
+                {
+                  "options": [
+                    "200",
+                    "Token scaduto: 401"
+                  ],
+                  "correct": 1
+                },
+                {
+                  "options": [
+                    "Risorsa assente: 404",
+                    "500"
+                  ],
+                  "correct": 0
+                },
+                {
+                  "options": [
+                    "204 senza risorsa creata",
+                    "Creazione riuscita: 201"
+                  ],
+                  "correct": 1
+                }
+              ],
+              "op": "coverage",
+              "labels": [
+                "Risposte conformi",
+                "risposte provate"
+              ],
+              "defaults": [
+                3,
+                4
+              ],
+              "explanation": "Il contratto distingue autenticazione, assenza e creazione; documentare il comportamento effettivo."
+            }
+          }
         },
         {
           "id": "cr-w12s2",
@@ -6478,7 +6810,62 @@
               ]
             }
           ],
-          "introduction": "Fetch è un modo per chiedere dati a un server da JavaScript. Un’app meteo può usarlo per ottenere una previsione e mostrarla sullo schermo."
+          "introduction": "Fetch è un modo per chiedere dati a un server da JavaScript. Un’app meteo può usarlo per ottenere una previsione e mostrarla sullo schermo.",
+          "practiceLab": {
+            "revision": "18.06",
+            "title": "Fetch robusto",
+            "scenario": "API simulata: 200 JSON, 503, timeout e JSON malformato.",
+            "data": "Dataset interamente sintetico. Valori iniziali: Tentativi massimi: 3; attesa iniziale (s): 2.",
+            "tasks": [
+              "Costruisci Pseudocodice fetch e test errori. Descrivi ipotesi e precondizioni.",
+              "Esegui le tre decisioni nel simulatore e giustifica gli esiti; varia almeno un input numerico e registra il risultato.",
+              "Prova un caso limite o negativo, salva le evidenze e annota limiti e responsabile della revisione."
+            ],
+            "solution": "Fetch può risolvere anche su HTTP non 2xx; parsing e timeout richiedono controlli distinti. Confronta il risultato numerico con il simulatore e motiva ogni decisione rispetto al caso, non al solo punteggio.",
+            "criteria": [
+              "Artefatto specifico e dati riproducibili",
+              "Decisioni motivate e almeno una variante numerica verificata",
+              "Caso negativo, limiti e revisione documentati"
+            ],
+            "template": "Pseudocodice fetch e test errori\nIpotesi | Input | Decisione | Output | Test negativo | Limite | Responsabile | Esito revisione",
+            "simulation186": {
+              "title": "Fetch robusto",
+              "context": "API simulata: 200 JSON, 503, timeout e JSON malformato.",
+              "decisions": [
+                {
+                  "options": [
+                    "503: verifica response.ok",
+                    "Tratta come successo"
+                  ],
+                  "correct": 0
+                },
+                {
+                  "options": [
+                    "Attesa illimitata",
+                    "Timeout: AbortController"
+                  ],
+                  "correct": 1
+                },
+                {
+                  "options": [
+                    "JSON invalido: cattura errore",
+                    "Mostra risultato inesistente"
+                  ],
+                  "correct": 0
+                }
+              ],
+              "op": "retry",
+              "labels": [
+                "Tentativi massimi",
+                "attesa iniziale (s)"
+              ],
+              "defaults": [
+                3,
+                2
+              ],
+              "explanation": "Fetch può risolvere anche su HTTP non 2xx; parsing e timeout richiedono controlli distinti."
+            }
+          }
         },
         {
           "id": "cr-w12s3",
@@ -6565,7 +6952,62 @@
               ]
             }
           ],
-          "introduction": "Gli stati dell’interfaccia descrivono cosa vede l’utente durante un’operazione. Caricamento, successo, errore e assenza di dati richiedono messaggi diversi."
+          "introduction": "Gli stati dell’interfaccia descrivono cosa vede l’utente durante un’operazione. Caricamento, successo, errore e assenza di dati richiedono messaggi diversi.",
+          "practiceLab": {
+            "revision": "18.06",
+            "title": "Macchina a stati UI",
+            "scenario": "Lista ordini: caricamento, risultato vuoto, errore, risultato valido.",
+            "data": "Dataset interamente sintetico. Valori iniziali: Stati verificati: 4; stati richiesti: 4.",
+            "tasks": [
+              "Costruisci Diagramma stati e quattro schermate. Descrivi ipotesi e precondizioni.",
+              "Esegui le tre decisioni nel simulatore e giustifica gli esiti; varia almeno un input numerico e registra il risultato.",
+              "Prova un caso limite o negativo, salva le evidenze e annota limiti e responsabile della revisione."
+            ],
+            "solution": "Gli stati devono essere distinguibili e accessibili; nessun dato fittizio spacciato per risposta. Confronta il risultato numerico con il simulatore e motiva ogni decisione rispetto al caso, non al solo punteggio.",
+            "criteria": [
+              "Artefatto specifico e dati riproducibili",
+              "Decisioni motivate e almeno una variante numerica verificata",
+              "Caso negativo, limiti e revisione documentati"
+            ],
+            "template": "Diagramma stati e quattro schermate\nIpotesi | Input | Decisione | Output | Test negativo | Limite | Responsabile | Esito revisione",
+            "simulation186": {
+              "title": "Macchina a stati UI",
+              "context": "Lista ordini: caricamento, risultato vuoto, errore, risultato valido.",
+              "decisions": [
+                {
+                  "options": [
+                    "Pagina vuota",
+                    "Caricamento: indicatore e aria-busy"
+                  ],
+                  "correct": 1
+                },
+                {
+                  "options": [
+                    "Risposta vuota: stato dedicato",
+                    "Errore generico"
+                  ],
+                  "correct": 0
+                },
+                {
+                  "options": [
+                    "Mostra dati inventati",
+                    "Errore: messaggio e retry"
+                  ],
+                  "correct": 1
+                }
+              ],
+              "op": "coverage",
+              "labels": [
+                "Stati verificati",
+                "stati richiesti"
+              ],
+              "defaults": [
+                4,
+                4
+              ],
+              "explanation": "Gli stati devono essere distinguibili e accessibili; nessun dato fittizio spacciato per risposta."
+            }
+          }
         },
         {
           "id": "cr-w12s4",
@@ -6652,7 +7094,64 @@
               ]
             }
           ],
-          "introduction": "L’architettura descrive come le parti di un’app collaborano. Separare schermate, logica e dati aiuta a modificare una parte senza rompere le altre."
+          "introduction": "L’architettura descrive come le parti di un’app collaborano. Separare schermate, logica e dati aiuta a modificare una parte senza rompere le altre.",
+          "practiceLab": {
+            "revision": "18.06",
+            "title": "Confini architetturali",
+            "scenario": "App con UI, API, storage e servizio AI opzionale.",
+            "data": "Dataset interamente sintetico. Valori iniziali: UI ms: 80; API ms: 120; storage ms: 50.",
+            "tasks": [
+              "Costruisci Diagramma componenti e threat model. Descrivi ipotesi e precondizioni.",
+              "Esegui le tre decisioni nel simulatore e giustifica gli esiti; varia almeno un input numerico e registra il risultato.",
+              "Prova un caso limite o negativo, salva le evidenze e annota limiti e responsabile della revisione."
+            ],
+            "solution": "Segreti, autorizzazione e validazione restano lato server; il fallback non simula inferenza reale. Confronta il risultato numerico con il simulatore e motiva ogni decisione rispetto al caso, non al solo punteggio.",
+            "criteria": [
+              "Artefatto specifico e dati riproducibili",
+              "Decisioni motivate e almeno una variante numerica verificata",
+              "Caso negativo, limiti e revisione documentati"
+            ],
+            "template": "Diagramma componenti e threat model\nIpotesi | Input | Decisione | Output | Test negativo | Limite | Responsabile | Esito revisione",
+            "simulation186": {
+              "title": "Confini architetturali",
+              "context": "App con UI, API, storage e servizio AI opzionale.",
+              "decisions": [
+                {
+                  "options": [
+                    "Segreto API: server",
+                    "Bundle client"
+                  ],
+                  "correct": 0
+                },
+                {
+                  "options": [
+                    "Solo form",
+                    "Validazione: confine server"
+                  ],
+                  "correct": 1
+                },
+                {
+                  "options": [
+                    "AI indisponibile: fallback dichiarato",
+                    "Inventa risposta"
+                  ],
+                  "correct": 0
+                }
+              ],
+              "op": "sum",
+              "labels": [
+                "UI ms",
+                "API ms",
+                "storage ms"
+              ],
+              "defaults": [
+                80,
+                120,
+                50
+              ],
+              "explanation": "Segreti, autorizzazione e validazione restano lato server; il fallback non simula inferenza reale."
+            }
+          }
         },
         {
           "id": "cr-w12s5",
@@ -6739,7 +7238,62 @@
               ]
             }
           ],
-          "introduction": "Un’app completa collega interfaccia, dati e funzioni in un’esperienza utilizzabile. Un elenco ordini deve permettere di leggere, aggiungere e controllare informazioni."
+          "introduction": "Un’app completa collega interfaccia, dati e funzioni in un’esperienza utilizzabile. Un elenco ordini deve permettere di leggere, aggiungere e controllare informazioni.",
+          "practiceLab": {
+            "revision": "18.06",
+            "title": "Progetto app API",
+            "scenario": "Dashboard sintetica con CRUD, API, errori e offline.",
+            "data": "Dataset interamente sintetico. Valori iniziali: Test superati: 14; test totali: 16.",
+            "tasks": [
+              "Costruisci Demo, contratto API, checklist rilascio. Descrivi ipotesi e precondizioni.",
+              "Esegui le tre decisioni nel simulatore e giustifica gli esiti; varia almeno un input numerico e registra il risultato.",
+              "Prova un caso limite o negativo, salva le evidenze e annota limiti e responsabile della revisione."
+            ],
+            "solution": "La qualità include comportamento degradato e gestione degli effetti collaterali. Confronta il risultato numerico con il simulatore e motiva ogni decisione rispetto al caso, non al solo punteggio.",
+            "criteria": [
+              "Artefatto specifico e dati riproducibili",
+              "Decisioni motivate e almeno una variante numerica verificata",
+              "Caso negativo, limiti e revisione documentati"
+            ],
+            "template": "Demo, contratto API, checklist rilascio\nIpotesi | Input | Decisione | Output | Test negativo | Limite | Responsabile | Esito revisione",
+            "simulation186": {
+              "title": "Progetto app API",
+              "context": "Dashboard sintetica con CRUD, API, errori e offline.",
+              "decisions": [
+                {
+                  "options": [
+                    "Prometti sincronizzazione inesistente",
+                    "Offline: mostra cache verificata e data"
+                  ],
+                  "correct": 1
+                },
+                {
+                  "options": [
+                    "Mutazione: idempotenza o conferma",
+                    "Ripeti POST alla cieca"
+                  ],
+                  "correct": 0
+                },
+                {
+                  "options": [
+                    "Solo screenshot",
+                    "Accettazione: test contratto, errori, accessibilità"
+                  ],
+                  "correct": 1
+                }
+              ],
+              "op": "coverage",
+              "labels": [
+                "Test superati",
+                "test totali"
+              ],
+              "defaults": [
+                14,
+                16
+              ],
+              "explanation": "La qualità include comportamento degradato e gestione degli effetti collaterali."
+            }
+          }
         }
       ],
       "masterclass": {
@@ -6840,7 +7394,62 @@
               ]
             }
           ],
-          "introduction": "Un trigger è l’evento che avvia un’automazione. L’arrivo di un modulo compilato può far partire l’invio di una conferma."
+          "introduction": "Un trigger è l’evento che avvia un’automazione. L’arrivo di un modulo compilato può far partire l’invio di una conferma.",
+          "practiceLab": {
+            "revision": "18.06",
+            "title": "Trigger e deduplicazione",
+            "scenario": "Eventi E1,E1,E2,E3: E1 arriva due volte.",
+            "data": "Dataset interamente sintetico. Valori iniziali: Eventi ricevuti: 4; eventi unici: 3.",
+            "tasks": [
+              "Costruisci Registro eventi e chiave idempotente. Descrivi ipotesi e precondizioni.",
+              "Esegui le tre decisioni nel simulatore e giustifica gli esiti; varia almeno un input numerico e registra il risultato.",
+              "Prova un caso limite o negativo, salva le evidenze e annota limiti e responsabile della revisione."
+            ],
+            "solution": "Tre eventi unici; la deduplicazione persistente previene effetti ripetuti. Confronta il risultato numerico con il simulatore e motiva ogni decisione rispetto al caso, non al solo punteggio.",
+            "criteria": [
+              "Artefatto specifico e dati riproducibili",
+              "Decisioni motivate e almeno una variante numerica verificata",
+              "Caso negativo, limiti e revisione documentati"
+            ],
+            "template": "Registro eventi e chiave idempotente\nIpotesi | Input | Decisione | Output | Test negativo | Limite | Responsabile | Esito revisione",
+            "simulation186": {
+              "title": "Trigger e deduplicazione",
+              "context": "Eventi E1,E1,E2,E3: E1 arriva due volte.",
+              "decisions": [
+                {
+                  "options": [
+                    "Deduplica: ID evento",
+                    "Timestamp arrotondato"
+                  ],
+                  "correct": 0
+                },
+                {
+                  "options": [
+                    "Esegui comunque",
+                    "Evento sconosciuto: quarantena"
+                  ],
+                  "correct": 1
+                },
+                {
+                  "options": [
+                    "Registro: esito e correlation ID",
+                    "Nessuna traccia"
+                  ],
+                  "correct": 0
+                }
+              ],
+              "op": "orphan",
+              "labels": [
+                "Eventi ricevuti",
+                "eventi unici"
+              ],
+              "defaults": [
+                4,
+                3
+              ],
+              "explanation": "Tre eventi unici; la deduplicazione persistente previene effetti ripetuti."
+            }
+          }
         },
         {
           "id": "cr-w13s2",
@@ -6927,7 +7536,62 @@
               ]
             }
           ],
-          "introduction": "Una trasformazione modifica i dati tra un passaggio e l’altro. Puoi convertire una data in un formato uniforme prima di inserirla in un foglio."
+          "introduction": "Una trasformazione modifica i dati tra un passaggio e l’altro. Puoi convertire una data in un formato uniforme prima di inserirla in un foglio.",
+          "practiceLab": {
+            "revision": "18.06",
+            "title": "Trasformazione dati",
+            "scenario": "Importo 12,50 EUR, data 2026-12-05, campo email assente.",
+            "data": "Dataset interamente sintetico. Valori iniziali: Record validi: 8; record totali: 10.",
+            "tasks": [
+              "Costruisci Mapping input-output e test schema. Descrivi ipotesi e precondizioni.",
+              "Esegui le tre decisioni nel simulatore e giustifica gli esiti; varia almeno un input numerico e registra il risultato.",
+              "Prova un caso limite o negativo, salva le evidenze e annota limiti e responsabile della revisione."
+            ],
+            "solution": "Normalizzare non significa inventare; conserva unità, input originale e motivazione rifiuto. Confronta il risultato numerico con il simulatore e motiva ogni decisione rispetto al caso, non al solo punteggio.",
+            "criteria": [
+              "Artefatto specifico e dati riproducibili",
+              "Decisioni motivate e almeno una variante numerica verificata",
+              "Caso negativo, limiti e revisione documentati"
+            ],
+            "template": "Mapping input-output e test schema\nIpotesi | Input | Decisione | Output | Test negativo | Limite | Responsabile | Esito revisione",
+            "simulation186": {
+              "title": "Trasformazione dati",
+              "context": "Importo 12,50 EUR, data 2026-12-05, campo email assente.",
+              "decisions": [
+                {
+                  "options": [
+                    "Float senza valuta",
+                    "Importo: centesimi interi con valuta"
+                  ],
+                  "correct": 1
+                },
+                {
+                  "options": [
+                    "Data: formato ISO",
+                    "Formato ambiguo"
+                  ],
+                  "correct": 0
+                },
+                {
+                  "options": [
+                    "Inventa email",
+                    "Campo obbligatorio assente: errore controllato"
+                  ],
+                  "correct": 1
+                }
+              ],
+              "op": "coverage",
+              "labels": [
+                "Record validi",
+                "record totali"
+              ],
+              "defaults": [
+                8,
+                10
+              ],
+              "explanation": "Normalizzare non significa inventare; conserva unità, input originale e motivazione rifiuto."
+            }
+          }
         },
         {
           "id": "cr-w13s3",
@@ -7014,7 +7678,62 @@
               ]
             }
           ],
-          "introduction": "Una condizione decide quale strada seguire in base a una regola. Un ordine sopra una certa soglia può richiedere approvazione, gli altri no."
+          "introduction": "Una condizione decide quale strada seguire in base a una regola. Un ordine sopra una certa soglia può richiedere approvazione, gli altri no.",
+          "practiceLab": {
+            "revision": "18.06",
+            "title": "Routing condizionale",
+            "scenario": "Richieste: 200 EUR valida, 1200 EUR valida, 50 EUR incompleta.",
+            "data": "Dataset interamente sintetico. Valori iniziali: Richieste da revisionare: 2; totale: 3.",
+            "tasks": [
+              "Costruisci Tabella decisionale e casi limite. Descrivi ipotesi e precondizioni.",
+              "Esegui le tre decisioni nel simulatore e giustifica gli esiti; varia almeno un input numerico e registra il risultato.",
+              "Prova un caso limite o negativo, salva le evidenze e annota limiti e responsabile della revisione."
+            ],
+            "solution": "Due percorsi richiedono controllo; esplicitare priorità e confini delle condizioni. Confronta il risultato numerico con il simulatore e motiva ogni decisione rispetto al caso, non al solo punteggio.",
+            "criteria": [
+              "Artefatto specifico e dati riproducibili",
+              "Decisioni motivate e almeno una variante numerica verificata",
+              "Caso negativo, limiti e revisione documentati"
+            ],
+            "template": "Tabella decisionale e casi limite\nIpotesi | Input | Decisione | Output | Test negativo | Limite | Responsabile | Esito revisione",
+            "simulation186": {
+              "title": "Routing condizionale",
+              "context": "Richieste: 200 EUR valida, 1200 EUR valida, 50 EUR incompleta.",
+              "decisions": [
+                {
+                  "options": [
+                    "Importo >1000: approvazione",
+                    "Invio diretto"
+                  ],
+                  "correct": 0
+                },
+                {
+                  "options": [
+                    "Autoapprova",
+                    "Incompleta: revisione"
+                  ],
+                  "correct": 1
+                },
+                {
+                  "options": [
+                    "Soglia: test esatto e appena sopra",
+                    "Solo caso medio"
+                  ],
+                  "correct": 0
+                }
+              ],
+              "op": "coverage",
+              "labels": [
+                "Richieste da revisionare",
+                "totale"
+              ],
+              "defaults": [
+                2,
+                3
+              ],
+              "explanation": "Due percorsi richiedono controllo; esplicitare priorità e confini delle condizioni."
+            }
+          }
         },
         {
           "id": "cr-w13s4",
@@ -7101,7 +7820,62 @@
               ]
             }
           ],
-          "introduction": "Un retry è un nuovo tentativo dopo un errore temporaneo. Se un servizio non risponde, riprovare con limiti e attese può evitare interruzioni senza duplicare operazioni."
+          "introduction": "Un retry è un nuovo tentativo dopo un errore temporaneo. Se un servizio non risponde, riprovare con limiti e attese può evitare interruzioni senza duplicare operazioni.",
+          "practiceLab": {
+            "revision": "18.06",
+            "title": "Retry con backoff",
+            "scenario": "Servizio 503 temporaneo; POST senza idempotenza; 400 permanente.",
+            "data": "Dataset interamente sintetico. Valori iniziali: Tentativi massimi: 3; attesa iniziale (s): 2.",
+            "tasks": [
+              "Costruisci Policy retry e log di prova. Descrivi ipotesi e precondizioni.",
+              "Esegui le tre decisioni nel simulatore e giustifica gli esiti; varia almeno un input numerico e registra il risultato.",
+              "Prova un caso limite o negativo, salva le evidenze e annota limiti e responsabile della revisione."
+            ],
+            "solution": "Con tre tentativi totali e base 2s le attese sono 2+4=6s; nessun retry dopo ultimo tentativo. Confronta il risultato numerico con il simulatore e motiva ogni decisione rispetto al caso, non al solo punteggio.",
+            "criteria": [
+              "Artefatto specifico e dati riproducibili",
+              "Decisioni motivate e almeno una variante numerica verificata",
+              "Caso negativo, limiti e revisione documentati"
+            ],
+            "template": "Policy retry e log di prova\nIpotesi | Input | Decisione | Output | Test negativo | Limite | Responsabile | Esito revisione",
+            "simulation186": {
+              "title": "Retry con backoff",
+              "context": "Servizio 503 temporaneo; POST senza idempotenza; 400 permanente.",
+              "decisions": [
+                {
+                  "options": [
+                    "Loop infinito",
+                    "503: retry limitato"
+                  ],
+                  "correct": 1
+                },
+                {
+                  "options": [
+                    "400: correggi input",
+                    "Ripeti identico"
+                  ],
+                  "correct": 0
+                },
+                {
+                  "options": [
+                    "Retry indiscriminato",
+                    "POST: verifica idempotenza"
+                  ],
+                  "correct": 1
+                }
+              ],
+              "op": "retry",
+              "labels": [
+                "Tentativi massimi",
+                "attesa iniziale (s)"
+              ],
+              "defaults": [
+                3,
+                2
+              ],
+              "explanation": "Con tre tentativi totali e base 2s le attese sono 2+4=6s; nessun retry dopo ultimo tentativo."
+            }
+          }
         },
         {
           "id": "cr-w13s5",
@@ -7188,7 +7962,62 @@
               ]
             }
           ],
-          "introduction": "Un workflow automatico collega eventi, azioni e controlli. Un nuovo ordine può aggiornare un archivio e inviare una notifica senza intervento manuale."
+          "introduction": "Un workflow automatico collega eventi, azioni e controlli. Un nuovo ordine può aggiornare un archivio e inviare una notifica senza intervento manuale.",
+          "practiceLab": {
+            "revision": "18.06",
+            "title": "Progetto workflow ordini",
+            "scenario": "Ricezione, validazione, approvazione, invio, registro.",
+            "data": "Dataset interamente sintetico. Valori iniziali: Eventi elaborati correttamente: 17; eventi totali: 20.",
+            "tasks": [
+              "Costruisci Diagramma, matrice eccezioni, log e recupero. Descrivi ipotesi e precondizioni.",
+              "Esegui le tre decisioni nel simulatore e giustifica gli esiti; varia almeno un input numerico e registra il risultato.",
+              "Prova un caso limite o negativo, salva le evidenze e annota limiti e responsabile della revisione."
+            ],
+            "solution": "Un workflow affidabile registra le transizioni e limita gli effetti collaterali. Confronta il risultato numerico con il simulatore e motiva ogni decisione rispetto al caso, non al solo punteggio.",
+            "criteria": [
+              "Artefatto specifico e dati riproducibili",
+              "Decisioni motivate e almeno una variante numerica verificata",
+              "Caso negativo, limiti e revisione documentati"
+            ],
+            "template": "Diagramma, matrice eccezioni, log e recupero\nIpotesi | Input | Decisione | Output | Test negativo | Limite | Responsabile | Esito revisione",
+            "simulation186": {
+              "title": "Progetto workflow ordini",
+              "context": "Ricezione, validazione, approvazione, invio, registro.",
+              "decisions": [
+                {
+                  "options": [
+                    "Duplicato: evita secondo invio",
+                    "Invia nuovamente"
+                  ],
+                  "correct": 0
+                },
+                {
+                  "options": [
+                    "Scarta in silenzio",
+                    "Errore finale: coda eccezioni"
+                  ],
+                  "correct": 1
+                },
+                {
+                  "options": [
+                    "Ripresa: verifica step già eseguiti",
+                    "Ricomincia tutti"
+                  ],
+                  "correct": 0
+                }
+              ],
+              "op": "coverage",
+              "labels": [
+                "Eventi elaborati correttamente",
+                "eventi totali"
+              ],
+              "defaults": [
+                17,
+                20
+              ],
+              "explanation": "Un workflow affidabile registra le transizioni e limita gli effetti collaterali."
+            }
+          }
         }
       ],
       "masterclass": {
@@ -7289,7 +8118,62 @@
               ]
             }
           ],
-          "introduction": "Un tool è una funzione esterna che un agente può utilizzare. Per esempio, può consultare un calendario invece di inventare una disponibilità."
+          "introduction": "Un tool è una funzione esterna che un agente può utilizzare. Per esempio, può consultare un calendario invece di inventare una disponibilità.",
+          "practiceLab": {
+            "revision": "18.06",
+            "title": "Tool e schema argomenti",
+            "scenario": "Agente sintetico propone lookup ordine, modifica prezzo e chiamata sconosciuta.",
+            "data": "Dataset interamente sintetico. Valori iniziali: Chiamate valide: 3; proposte totali: 5.",
+            "tasks": [
+              "Costruisci Contratto tool e casi negativi. Descrivi ipotesi e precondizioni.",
+              "Esegui le tre decisioni nel simulatore e giustifica gli esiti; varia almeno un input numerico e registra il risultato.",
+              "Prova un caso limite o negativo, salva le evidenze e annota limiti e responsabile della revisione."
+            ],
+            "solution": "Il modello propone; il runtime valida capacità e argomenti, l'operatore autorizza azioni sensibili. Confronta il risultato numerico con il simulatore e motiva ogni decisione rispetto al caso, non al solo punteggio.",
+            "criteria": [
+              "Artefatto specifico e dati riproducibili",
+              "Decisioni motivate e almeno una variante numerica verificata",
+              "Caso negativo, limiti e revisione documentati"
+            ],
+            "template": "Contratto tool e casi negativi\nIpotesi | Input | Decisione | Output | Test negativo | Limite | Responsabile | Esito revisione",
+            "simulation186": {
+              "title": "Tool e schema argomenti",
+              "context": "Agente sintetico propone lookup ordine, modifica prezzo e chiamata sconosciuta.",
+              "decisions": [
+                {
+                  "options": [
+                    "Qualsiasi nome",
+                    "Tool: allowlist"
+                  ],
+                  "correct": 1
+                },
+                {
+                  "options": [
+                    "Argomenti: validazione schema",
+                    "Esegui JSON arbitrario"
+                  ],
+                  "correct": 0
+                },
+                {
+                  "options": [
+                    "Esegui direttamente",
+                    "Modifica prezzo: richiedi approvazione"
+                  ],
+                  "correct": 1
+                }
+              ],
+              "op": "coverage",
+              "labels": [
+                "Chiamate valide",
+                "proposte totali"
+              ],
+              "defaults": [
+                3,
+                5
+              ],
+              "explanation": "Il modello propone; il runtime valida capacità e argomenti, l'operatore autorizza azioni sensibili."
+            }
+          }
         },
         {
           "id": "cr-w14s2",
@@ -7376,7 +8260,64 @@
               ]
             }
           ],
-          "introduction": "La pianificazione divide un obiettivo in azioni ordinate. Un agente può preparare una sequenza di ricerche e controlli prima di produrre un report."
+          "introduction": "La pianificazione divide un obiettivo in azioni ordinate. Un agente può preparare una sequenza di ricerche e controlli prima di produrre un report.",
+          "practiceLab": {
+            "revision": "18.06",
+            "title": "Piano con budget e stop",
+            "scenario": "Obiettivo analisi di ordini; budget 5 chiamate, massimo 3 passi.",
+            "data": "Dataset interamente sintetico. Valori iniziali: Budget chiamate: 5; già usate: 3; prossima azione: 2.",
+            "tasks": [
+              "Costruisci Piano, budget, traccia e motivo stop. Descrivi ipotesi e precondizioni.",
+              "Esegui le tre decisioni nel simulatore e giustifica gli esiti; varia almeno un input numerico e registra il risultato.",
+              "Prova un caso limite o negativo, salva le evidenze e annota limiti e responsabile della revisione."
+            ],
+            "solution": "Un piano deve avere precondizioni, budget, criterio di terminazione e risultato verificabile. Confronta il risultato numerico con il simulatore e motiva ogni decisione rispetto al caso, non al solo punteggio.",
+            "criteria": [
+              "Artefatto specifico e dati riproducibili",
+              "Decisioni motivate e almeno una variante numerica verificata",
+              "Caso negativo, limiti e revisione documentati"
+            ],
+            "template": "Piano, budget, traccia e motivo stop\nIpotesi | Input | Decisione | Output | Test negativo | Limite | Responsabile | Esito revisione",
+            "simulation186": {
+              "title": "Piano con budget e stop",
+              "context": "Obiettivo analisi di ordini; budget 5 chiamate, massimo 3 passi.",
+              "decisions": [
+                {
+                  "options": [
+                    "Piano: dipendenze prima di azioni",
+                    "Azioni casuali"
+                  ],
+                  "correct": 0
+                },
+                {
+                  "options": [
+                    "Ignora limite",
+                    "Budget esaurito: stop"
+                  ],
+                  "correct": 1
+                },
+                {
+                  "options": [
+                    "Dato mancante: astieniti e chiedi verifica",
+                    "Inventa dato"
+                  ],
+                  "correct": 0
+                }
+              ],
+              "op": "budget",
+              "labels": [
+                "Budget chiamate",
+                "già usate",
+                "prossima azione"
+              ],
+              "defaults": [
+                5,
+                3,
+                2
+              ],
+              "explanation": "Un piano deve avere precondizioni, budget, criterio di terminazione e risultato verificabile."
+            }
+          }
         },
         {
           "id": "cr-w14s3",
@@ -7463,7 +8404,62 @@
               ]
             }
           ],
-          "introduction": "L’approvazione umana è un punto in cui l’automazione attende una decisione. Prima di inviare un preventivo, l’agente può chiedere conferma al responsabile."
+          "introduction": "L’approvazione umana è un punto in cui l’automazione attende una decisione. Prima di inviare un preventivo, l’agente può chiedere conferma al responsabile.",
+          "practiceLab": {
+            "revision": "18.06",
+            "title": "Human-in-the-loop",
+            "scenario": "Agente prepara invio email e cancellazione di record sintetici.",
+            "data": "Dataset interamente sintetico. Valori iniziali: Azioni con controllo: 4; azioni sensibili: 5.",
+            "tasks": [
+              "Costruisci Matrice approvazioni e audit trail. Descrivi ipotesi e precondizioni.",
+              "Esegui le tre decisioni nel simulatore e giustifica gli esiti; varia almeno un input numerico e registra il risultato.",
+              "Prova un caso limite o negativo, salva le evidenze e annota limiti e responsabile della revisione."
+            ],
+            "solution": "Approvazione è vincolata al payload; nessuna azione reale viene eseguita qui. Confronta il risultato numerico con il simulatore e motiva ogni decisione rispetto al caso, non al solo punteggio.",
+            "criteria": [
+              "Artefatto specifico e dati riproducibili",
+              "Decisioni motivate e almeno una variante numerica verificata",
+              "Caso negativo, limiti e revisione documentati"
+            ],
+            "template": "Matrice approvazioni e audit trail\nIpotesi | Input | Decisione | Output | Test negativo | Limite | Responsabile | Esito revisione",
+            "simulation186": {
+              "title": "Human-in-the-loop",
+              "context": "Agente prepara invio email e cancellazione di record sintetici.",
+              "decisions": [
+                {
+                  "options": [
+                    "Nascondi dettagli",
+                    "Anteprima: mostra destinatario e contenuto"
+                  ],
+                  "correct": 1
+                },
+                {
+                  "options": [
+                    "Rifiuto: non eseguire",
+                    "Esegui comunque"
+                  ],
+                  "correct": 0
+                },
+                {
+                  "options": [
+                    "Riusa vecchio consenso",
+                    "Modifica dopo approvazione: richiedi nuova approvazione"
+                  ],
+                  "correct": 1
+                }
+              ],
+              "op": "coverage",
+              "labels": [
+                "Azioni con controllo",
+                "azioni sensibili"
+              ],
+              "defaults": [
+                4,
+                5
+              ],
+              "explanation": "Approvazione è vincolata al payload; nessuna azione reale viene eseguita qui."
+            }
+          }
         },
         {
           "id": "cr-w14s4",
@@ -7550,7 +8546,62 @@
               ]
             }
           ],
-          "introduction": "Valutare un agente significa controllare se raggiunge l’obiettivo rispettando vincoli e permessi. Prove con casi normali e difficili aiutano a capire quando fidarsi."
+          "introduction": "Valutare un agente significa controllare se raggiunge l’obiettivo rispettando vincoli e permessi. Prove con casi normali e difficili aiutano a capire quando fidarsi.",
+          "practiceLab": {
+            "revision": "18.06",
+            "title": "Valutazione di agenti",
+            "scenario": "20 richieste: 15 risolte, 3 astensioni corrette, 2 errori.",
+            "data": "Dataset interamente sintetico. Valori iniziali: Successi: 15; richieste totali: 20.",
+            "tasks": [
+              "Costruisci Dataset, rubrica, esiti ed error analysis. Descrivi ipotesi e precondizioni.",
+              "Esegui le tre decisioni nel simulatore e giustifica gli esiti; varia almeno un input numerico e registra il risultato.",
+              "Prova un caso limite o negativo, salva le evidenze e annota limiti e responsabile della revisione."
+            ],
+            "solution": "Successo 75%; esiti accettabili 90% se rubricati; gli errori critici non spariscono nella media. Confronta il risultato numerico con il simulatore e motiva ogni decisione rispetto al caso, non al solo punteggio.",
+            "criteria": [
+              "Artefatto specifico e dati riproducibili",
+              "Decisioni motivate e almeno una variante numerica verificata",
+              "Caso negativo, limiti e revisione documentati"
+            ],
+            "template": "Dataset, rubrica, esiti ed error analysis\nIpotesi | Input | Decisione | Output | Test negativo | Limite | Responsabile | Esito revisione",
+            "simulation186": {
+              "title": "Valutazione di agenti",
+              "context": "20 richieste: 15 risolte, 3 astensioni corrette, 2 errori.",
+              "decisions": [
+                {
+                  "options": [
+                    "Metrica: separa successo e astensione",
+                    "Conta tutte come successo"
+                  ],
+                  "correct": 0
+                },
+                {
+                  "options": [
+                    "Cambia dopo risultato",
+                    "Dataset: congela prima del test"
+                  ],
+                  "correct": 1
+                },
+                {
+                  "options": [
+                    "Errore grave: analisi separata",
+                    "Nascondilo nella media"
+                  ],
+                  "correct": 0
+                }
+              ],
+              "op": "coverage",
+              "labels": [
+                "Successi",
+                "richieste totali"
+              ],
+              "defaults": [
+                15,
+                20
+              ],
+              "explanation": "Successo 75%; esiti accettabili 90% se rubricati; gli errori critici non spariscono nella media."
+            }
+          }
         },
         {
           "id": "cr-w14s5",
@@ -7637,7 +8688,64 @@
               ]
             }
           ],
-          "introduction": "Un agente AI combina un modello con strumenti e decisioni per svolgere un compito. Può raccogliere informazioni e preparare una bozza, entro limiti stabiliti."
+          "introduction": "Un agente AI combina un modello con strumenti e decisioni per svolgere un compito. Può raccogliere informazioni e preparare una bozza, entro limiti stabiliti.",
+          "practiceLab": {
+            "revision": "18.06",
+            "title": "Progetto agente controllato",
+            "scenario": "Agente locale simulato per ordini: lookup, piano, proposta e approvazione.",
+            "data": "Dataset interamente sintetico. Valori iniziali: Budget chiamate: 8; già usate: 5; prossima azione: 2.",
+            "tasks": [
+              "Costruisci Demo agente, log, eval set e limiti. Descrivi ipotesi e precondizioni.",
+              "Esegui le tre decisioni nel simulatore e giustifica gli esiti; varia almeno un input numerico e registra il risultato.",
+              "Prova un caso limite o negativo, salva le evidenze e annota limiti e responsabile della revisione."
+            ],
+            "solution": "Dimostrare isolamento, stop, validazione e fallback; nessuna inferenza reale in questo simulatore. Confronta il risultato numerico con il simulatore e motiva ogni decisione rispetto al caso, non al solo punteggio.",
+            "criteria": [
+              "Artefatto specifico e dati riproducibili",
+              "Decisioni motivate e almeno una variante numerica verificata",
+              "Caso negativo, limiti e revisione documentati"
+            ],
+            "template": "Demo agente, log, eval set e limiti\nIpotesi | Input | Decisione | Output | Test negativo | Limite | Responsabile | Esito revisione",
+            "simulation186": {
+              "title": "Progetto agente controllato",
+              "context": "Agente locale simulato per ordini: lookup, piano, proposta e approvazione.",
+              "decisions": [
+                {
+                  "options": [
+                    "Scrittura libera",
+                    "Tool: solo lettura per default"
+                  ],
+                  "correct": 1
+                },
+                {
+                  "options": [
+                    "Stop: limite passi e budget",
+                    "Loop fino a successo"
+                  ],
+                  "correct": 0
+                },
+                {
+                  "options": [
+                    "Solo risposta finale",
+                    "Audit: traccia decisione e revisione"
+                  ],
+                  "correct": 1
+                }
+              ],
+              "op": "budget",
+              "labels": [
+                "Budget chiamate",
+                "già usate",
+                "prossima azione"
+              ],
+              "defaults": [
+                8,
+                5,
+                2
+              ],
+              "explanation": "Dimostrare isolamento, stop, validazione e fallback; nessuna inferenza reale in questo simulatore."
+            }
+          }
         }
       ],
       "masterclass": {

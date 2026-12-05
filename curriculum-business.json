@@ -3669,7 +3669,62 @@
               ]
             }
           ],
-          "introduction": "Completare una specializzazione significa consolidare le competenze dei moduli già studiati. Una sintesi delle decisioni e dei rischi aiuta a trasformare teoria in pratica manageriale. Oggi parti dal significato del concetto e dalla sua utilità per il lavoro."
+          "introduction": "Completare una specializzazione significa consolidare le competenze dei moduli già studiati. Una sintesi delle decisioni e dei rischi aiuta a trasformare teoria in pratica manageriale. Oggi parti dal significato del concetto e dalla sua utilità per il lavoro.",
+          "practiceLab": {
+            "revision": "18.06",
+            "title": "Mappa requisiti IBM",
+            "scenario": "Registro sintetico: 8 requisiti dichiarati, 5 evidenze, 3 mancanti. Non rappresenta criteri ufficiali.",
+            "data": "Dataset interamente sintetico. Valori iniziali: Evidenze disponibili: 5; requisiti dichiarati: 8.",
+            "tasks": [
+              "Costruisci Registro fonte-requisito-evidenza. Descrivi ipotesi e precondizioni.",
+              "Esegui le tre decisioni nel simulatore e giustifica gli esiti; varia almeno un input numerico e registra il risultato.",
+              "Prova un caso limite o negativo, salva le evidenze e annota limiti e responsabile della revisione."
+            ],
+            "solution": "5/8 è copertura del registro locale, non idoneità ufficiale. Confronta il risultato numerico con il simulatore e motiva ogni decisione rispetto al caso, non al solo punteggio.",
+            "criteria": [
+              "Artefatto specifico e dati riproducibili",
+              "Decisioni motivate e almeno una variante numerica verificata",
+              "Caso negativo, limiti e revisione documentati"
+            ],
+            "template": "Registro fonte-requisito-evidenza\nIpotesi | Input | Decisione | Output | Test negativo | Limite | Responsabile | Esito revisione",
+            "simulation186": {
+              "title": "Mappa requisiti IBM",
+              "context": "Registro sintetico: 8 requisiti dichiarati, 5 evidenze, 3 mancanti. Non rappresenta criteri ufficiali.",
+              "decisions": [
+                {
+                  "options": [
+                    "Fonte: verifica piattaforma ufficiale",
+                    "Deduce da frequenza"
+                  ],
+                  "correct": 0
+                },
+                {
+                  "options": [
+                    "Marca completa",
+                    "Evidenza mancante: segnala"
+                  ],
+                  "correct": 1
+                },
+                {
+                  "options": [
+                    "Stato: non rilasciata",
+                    "Dichiara certificato"
+                  ],
+                  "correct": 0
+                }
+              ],
+              "op": "coverage",
+              "labels": [
+                "Evidenze disponibili",
+                "requisiti dichiarati"
+              ],
+              "defaults": [
+                5,
+                8
+              ],
+              "explanation": "5/8 è copertura del registro locale, non idoneità ufficiale."
+            }
+          }
         },
         {
           "id": "b11s2",
@@ -3763,7 +3818,62 @@
               ]
             }
           ],
-          "introduction": "Completare una specializzazione significa consolidare le competenze dei moduli già studiati. Una sintesi delle decisioni e dei rischi aiuta a trasformare teoria in pratica manageriale. Oggi approfondisci il concetto, concentrandoti sui controlli e sulle decisioni che comporta."
+          "introduction": "Completare una specializzazione significa consolidare le competenze dei moduli già studiati. Una sintesi delle decisioni e dei rischi aiuta a trasformare teoria in pratica manageriale. Oggi approfondisci il concetto, concentrandoti sui controlli e sulle decisioni che comporta.",
+          "practiceLab": {
+            "revision": "18.06",
+            "title": "Audit delle prove formative",
+            "scenario": "Tre artefatti: caso con fonte, calcolo senza fonte, quiz non verificato.",
+            "data": "Dataset interamente sintetico. Valori iniziali: Artefatti verificati: 2; artefatti totali: 3.",
+            "tasks": [
+              "Costruisci Dossier evidenze e piano lacune. Descrivi ipotesi e precondizioni.",
+              "Esegui le tre decisioni nel simulatore e giustifica gli esiti; varia almeno un input numerico e registra il risultato.",
+              "Prova un caso limite o negativo, salva le evidenze e annota limiti e responsabile della revisione."
+            ],
+            "solution": "Separare competenza dimostrata, attestazione esterna e requisiti mancanti. Confronta il risultato numerico con il simulatore e motiva ogni decisione rispetto al caso, non al solo punteggio.",
+            "criteria": [
+              "Artefatto specifico e dati riproducibili",
+              "Decisioni motivate e almeno una variante numerica verificata",
+              "Caso negativo, limiti e revisione documentati"
+            ],
+            "template": "Dossier evidenze e piano lacune\nIpotesi | Input | Decisione | Output | Test negativo | Limite | Responsabile | Esito revisione",
+            "simulation186": {
+              "title": "Audit delle prove formative",
+              "context": "Tre artefatti: caso con fonte, calcolo senza fonte, quiz non verificato.",
+              "decisions": [
+                {
+                  "options": [
+                    "Accetta senza verifica",
+                    "Calcolo: ricalcola e collega fonte"
+                  ],
+                  "correct": 1
+                },
+                {
+                  "options": [
+                    "Quiz: distingue esito locale",
+                    "Equivale a titolo ufficiale"
+                  ],
+                  "correct": 0
+                },
+                {
+                  "options": [
+                    "Solo punteggio",
+                    "Audit: responsabile e data"
+                  ],
+                  "correct": 1
+                }
+              ],
+              "op": "coverage",
+              "labels": [
+                "Artefatti verificati",
+                "artefatti totali"
+              ],
+              "defaults": [
+                2,
+                3
+              ],
+              "explanation": "Separare competenza dimostrata, attestazione esterna e requisiti mancanti."
+            }
+          }
         },
         {
           "id": "b11s3",
@@ -3844,7 +3954,64 @@
               ]
             }
           ],
-          "introduction": "Completare una specializzazione significa consolidare le competenze dei moduli già studiati. Una sintesi delle decisioni e dei rischi aiuta a trasformare teoria in pratica manageriale. Oggi lo applichi a un risultato concreto: Confronto fornitori e criteri di acquisto."
+          "introduction": "Completare una specializzazione significa consolidare le competenze dei moduli già studiati. Una sintesi delle decisioni e dei rischi aiuta a trasformare teoria in pratica manageriale. Oggi lo applichi a un risultato concreto: Confronto fornitori e criteri di acquisto.",
+          "practiceLab": {
+            "revision": "18.06",
+            "title": "Confronto fornitori AI",
+            "scenario": "A: costo 800/mese, B: 600/mese; B non soddisfa requisito privacy vincolante.",
+            "data": "Dataset interamente sintetico. Valori iniziali: Canone mensile EUR: 800; onboarding EUR: 1200; mesi: 12.",
+            "tasks": [
+              "Costruisci Matrice fornitori, TCO, clausole e decisione. Descrivi ipotesi e precondizioni.",
+              "Esegui le tre decisioni nel simulatore e giustifica gli esiti; varia almeno un input numerico e registra il risultato.",
+              "Prova un caso limite o negativo, salva le evidenze e annota limiti e responsabile della revisione."
+            ],
+            "solution": "Il risparmio nominale non supera un requisito non negoziabile; TCO e gate distinti. Confronta il risultato numerico con il simulatore e motiva ogni decisione rispetto al caso, non al solo punteggio.",
+            "criteria": [
+              "Artefatto specifico e dati riproducibili",
+              "Decisioni motivate e almeno una variante numerica verificata",
+              "Caso negativo, limiti e revisione documentati"
+            ],
+            "template": "Matrice fornitori, TCO, clausole e decisione\nIpotesi | Input | Decisione | Output | Test negativo | Limite | Responsabile | Esito revisione",
+            "simulation186": {
+              "title": "Confronto fornitori AI",
+              "context": "A: costo 800/mese, B: 600/mese; B non soddisfa requisito privacy vincolante.",
+              "decisions": [
+                {
+                  "options": [
+                    "Privacy: gate obbligatorio",
+                    "Compensa con prezzo"
+                  ],
+                  "correct": 0
+                },
+                {
+                  "options": [
+                    "Solo canone",
+                    "Costo: TCO con onboarding"
+                  ],
+                  "correct": 1
+                },
+                {
+                  "options": [
+                    "Decisione: pilota con criteri",
+                    "Acquisto immediato"
+                  ],
+                  "correct": 0
+                }
+              ],
+              "op": "tco",
+              "labels": [
+                "Canone mensile EUR",
+                "onboarding EUR",
+                "mesi"
+              ],
+              "defaults": [
+                800,
+                1200,
+                12
+              ],
+              "explanation": "Il risparmio nominale non supera un requisito non negoziabile; TCO e gate distinti."
+            }
+          }
         }
       ],
       "masterclass": {
@@ -3943,7 +4110,64 @@
               ]
             }
           ],
-          "introduction": "Un business case è un documento che giustifica un investimento. Descrive problema, alternative, costi, benefici, rischi e criteri per decidere se procedere. Oggi parti dal significato del concetto e dalla sua utilità per il lavoro."
+          "introduction": "Un business case è un documento che giustifica un investimento. Descrive problema, alternative, costi, benefici, rischi e criteri per decidere se procedere. Oggi parti dal significato del concetto e dalla sua utilità per il lavoro.",
+          "practiceLab": {
+            "revision": "18.06",
+            "title": "Valore e fattibilità",
+            "scenario": "100 pratiche mensili: 12 min prima, 7 min dopo, inclusa revisione.",
+            "data": "Dataset interamente sintetico. Valori iniziali: Pratiche mensili: 100; minuti prima: 12; minuti dopo: 7.",
+            "tasks": [
+              "Costruisci Scheda valore-fattibilità-rischio. Descrivi ipotesi e precondizioni.",
+              "Esegui le tre decisioni nel simulatore e giustifica gli esiti; varia almeno un input numerico e registra il risultato.",
+              "Prova un caso limite o negativo, salva le evidenze e annota limiti e responsabile della revisione."
+            ],
+            "solution": "Risparmio teorico 500 minuti al mese; non ancora validato sul campo. Confronta il risultato numerico con il simulatore e motiva ogni decisione rispetto al caso, non al solo punteggio.",
+            "criteria": [
+              "Artefatto specifico e dati riproducibili",
+              "Decisioni motivate e almeno una variante numerica verificata",
+              "Caso negativo, limiti e revisione documentati"
+            ],
+            "template": "Scheda valore-fattibilità-rischio\nIpotesi | Input | Decisione | Output | Test negativo | Limite | Responsabile | Esito revisione",
+            "simulation186": {
+              "title": "Valore e fattibilità",
+              "context": "100 pratiche mensili: 12 min prima, 7 min dopo, inclusa revisione.",
+              "decisions": [
+                {
+                  "options": [
+                    "Campioni diversi",
+                    "Baseline: stesso perimetro"
+                  ],
+                  "correct": 1
+                },
+                {
+                  "options": [
+                    "Rischio: definisci owner",
+                    "Ignora"
+                  ],
+                  "correct": 0
+                },
+                {
+                  "options": [
+                    "Misura solo tempo",
+                    "Qualità: controlla errori"
+                  ],
+                  "correct": 1
+                }
+              ],
+              "op": "saving",
+              "labels": [
+                "Pratiche mensili",
+                "minuti prima",
+                "minuti dopo"
+              ],
+              "defaults": [
+                100,
+                12,
+                7
+              ],
+              "explanation": "Risparmio teorico 500 minuti al mese; non ancora validato sul campo."
+            }
+          }
         },
         {
           "id": "b12s2",
@@ -4037,7 +4261,64 @@
               ]
             }
           ],
-          "introduction": "Un business case è un documento che giustifica un investimento. Descrive problema, alternative, costi, benefici, rischi e criteri per decidere se procedere. Oggi approfondisci il concetto, concentrandoti sui controlli e sulle decisioni che comporta."
+          "introduction": "Un business case è un documento che giustifica un investimento. Descrive problema, alternative, costi, benefici, rischi e criteri per decidere se procedere. Oggi approfondisci il concetto, concentrandoti sui controlli e sulle decisioni che comporta.",
+          "practiceLab": {
+            "revision": "18.06",
+            "title": "Business case economico",
+            "scenario": "Benefici annui 12000 EUR, costi ricorrenti 4000, avvio 3000.",
+            "data": "Dataset interamente sintetico. Valori iniziali: Benefici annui EUR: 12000; costi annui EUR: 4000; avvio EUR: 3000.",
+            "tasks": [
+              "Costruisci Modello economico e sensibilità. Descrivi ipotesi e precondizioni.",
+              "Esegui le tre decisioni nel simulatore e giustifica gli esiti; varia almeno un input numerico e registra il risultato.",
+              "Prova un caso limite o negativo, salva le evidenze e annota limiti e responsabile della revisione."
+            ],
+            "solution": "Netto primo anno 5000 EUR; ROI su 7000 EUR = 71,43%; ipotesi da verificare. Confronta il risultato numerico con il simulatore e motiva ogni decisione rispetto al caso, non al solo punteggio.",
+            "criteria": [
+              "Artefatto specifico e dati riproducibili",
+              "Decisioni motivate e almeno una variante numerica verificata",
+              "Caso negativo, limiti e revisione documentati"
+            ],
+            "template": "Modello economico e sensibilità\nIpotesi | Input | Decisione | Output | Test negativo | Limite | Responsabile | Esito revisione",
+            "simulation186": {
+              "title": "Business case economico",
+              "context": "Benefici annui 12000 EUR, costi ricorrenti 4000, avvio 3000.",
+              "decisions": [
+                {
+                  "options": [
+                    "Orizzonte: primo anno esplicito",
+                    "Mescola anni"
+                  ],
+                  "correct": 0
+                },
+                {
+                  "options": [
+                    "Esclude avvio",
+                    "Costo: include setup"
+                  ],
+                  "correct": 1
+                },
+                {
+                  "options": [
+                    "Sensibilità: scenario prudente",
+                    "Una stima certa"
+                  ],
+                  "correct": 0
+                }
+              ],
+              "op": "roi",
+              "labels": [
+                "Benefici annui EUR",
+                "costi annui EUR",
+                "avvio EUR"
+              ],
+              "defaults": [
+                12000,
+                4000,
+                3000
+              ],
+              "explanation": "Netto primo anno 5000 EUR; ROI su 7000 EUR = 71,43%; ipotesi da verificare."
+            }
+          }
         },
         {
           "id": "b12s3",
@@ -4118,7 +4399,64 @@
               ]
             }
           ],
-          "introduction": "Un business case è un documento che giustifica un investimento. Descrive problema, alternative, costi, benefici, rischi e criteri per decidere se procedere. Oggi lo applichi a un risultato concreto: Business case con decisione go/no-go."
+          "introduction": "Un business case è un documento che giustifica un investimento. Descrive problema, alternative, costi, benefici, rischi e criteri per decidere se procedere. Oggi lo applichi a un risultato concreto: Business case con decisione go/no-go.",
+          "practiceLab": {
+            "revision": "18.06",
+            "title": "Progetto decisione go/no-go",
+            "scenario": "Business case sintetico: beneficio 10000, costi 8000, rischio privacy non risolto.",
+            "data": "Dataset interamente sintetico. Valori iniziali: Benefici annui EUR: 10000; costi annui EUR: 6000; avvio EUR: 2000.",
+            "tasks": [
+              "Costruisci Memo al comitato e registro decisioni. Descrivi ipotesi e precondizioni.",
+              "Esegui le tre decisioni nel simulatore e giustifica gli esiti; varia almeno un input numerico e registra il risultato.",
+              "Prova un caso limite o negativo, salva le evidenze e annota limiti e responsabile della revisione."
+            ],
+            "solution": "ROI positivo non autorizza il rollout; prima chiudere vincoli e testare il pilota. Confronta il risultato numerico con il simulatore e motiva ogni decisione rispetto al caso, non al solo punteggio.",
+            "criteria": [
+              "Artefatto specifico e dati riproducibili",
+              "Decisioni motivate e almeno una variante numerica verificata",
+              "Caso negativo, limiti e revisione documentati"
+            ],
+            "template": "Memo al comitato e registro decisioni\nIpotesi | Input | Decisione | Output | Test negativo | Limite | Responsabile | Esito revisione",
+            "simulation186": {
+              "title": "Progetto decisione go/no-go",
+              "context": "Business case sintetico: beneficio 10000, costi 8000, rischio privacy non risolto.",
+              "decisions": [
+                {
+                  "options": [
+                    "Go per ROI positivo",
+                    "Gate privacy: no-go finché aperto"
+                  ],
+                  "correct": 1
+                },
+                {
+                  "options": [
+                    "Pilota: criterio di stop",
+                    "Scala subito"
+                  ],
+                  "correct": 0
+                },
+                {
+                  "options": [
+                    "Decisione anonima",
+                    "Decisione: owner e scadenza"
+                  ],
+                  "correct": 1
+                }
+              ],
+              "op": "roi",
+              "labels": [
+                "Benefici annui EUR",
+                "costi annui EUR",
+                "avvio EUR"
+              ],
+              "defaults": [
+                10000,
+                6000,
+                2000
+              ],
+              "explanation": "ROI positivo non autorizza il rollout; prima chiudere vincoli e testare il pilota."
+            }
+          }
         }
       ],
       "masterclass": {
@@ -4217,7 +4555,62 @@
               ]
             }
           ],
-          "introduction": "No-code significa creare soluzioni con strumenti visuali anziché scrivere codice. Un modulo collegato a un foglio può semplificare una raccolta dati aziendale. Oggi parti dal significato del concetto e dalla sua utilità per il lavoro."
+          "introduction": "No-code significa creare soluzioni con strumenti visuali anziché scrivere codice. Un modulo collegato a un foglio può semplificare una raccolta dati aziendale. Oggi parti dal significato del concetto e dalla sua utilità per il lavoro.",
+          "practiceLab": {
+            "revision": "18.06",
+            "title": "No-code: processo e dati",
+            "scenario": "Richieste acquisto da form a tabella e notifica.",
+            "data": "Dataset interamente sintetico. Valori iniziali: Campi validi: 6; campi previsti: 8.",
+            "tasks": [
+              "Costruisci Mappa processo e schema form. Descrivi ipotesi e precondizioni.",
+              "Esegui le tre decisioni nel simulatore e giustifica gli esiti; varia almeno un input numerico e registra il risultato.",
+              "Prova un caso limite o negativo, salva le evidenze e annota limiti e responsabile della revisione."
+            ],
+            "solution": "Il no-code non elimina governance o validazione; rendere espliciti input, output e responsabilità. Confronta il risultato numerico con il simulatore e motiva ogni decisione rispetto al caso, non al solo punteggio.",
+            "criteria": [
+              "Artefatto specifico e dati riproducibili",
+              "Decisioni motivate e almeno una variante numerica verificata",
+              "Caso negativo, limiti e revisione documentati"
+            ],
+            "template": "Mappa processo e schema form\nIpotesi | Input | Decisione | Output | Test negativo | Limite | Responsabile | Esito revisione",
+            "simulation186": {
+              "title": "No-code: processo e dati",
+              "context": "Richieste acquisto da form a tabella e notifica.",
+              "decisions": [
+                {
+                  "options": [
+                    "Dati: schema obbligatorio",
+                    "Testo libero senza regole"
+                  ],
+                  "correct": 0
+                },
+                {
+                  "options": [
+                    "Link pubblico",
+                    "Accessi: minimo privilegio"
+                  ],
+                  "correct": 1
+                },
+                {
+                  "options": [
+                    "Test: record incompleto",
+                    "Solo record ideale"
+                  ],
+                  "correct": 0
+                }
+              ],
+              "op": "coverage",
+              "labels": [
+                "Campi validi",
+                "campi previsti"
+              ],
+              "defaults": [
+                6,
+                8
+              ],
+              "explanation": "Il no-code non elimina governance o validazione; rendere espliciti input, output e responsabilità."
+            }
+          }
         },
         {
           "id": "b13s2",
@@ -4311,7 +4704,62 @@
               ]
             }
           ],
-          "introduction": "No-code significa creare soluzioni con strumenti visuali anziché scrivere codice. Un modulo collegato a un foglio può semplificare una raccolta dati aziendale. Oggi approfondisci il concetto, concentrandoti sui controlli e sulle decisioni che comporta."
+          "introduction": "No-code significa creare soluzioni con strumenti visuali anziché scrivere codice. Un modulo collegato a un foglio può semplificare una raccolta dati aziendale. Oggi approfondisci il concetto, concentrandoti sui controlli e sulle decisioni che comporta.",
+          "practiceLab": {
+            "revision": "18.06",
+            "title": "Scelta dello strumento no-code",
+            "scenario": "Processo A regole fisse, B classificazione incerta, C approvazione pagamenti.",
+            "data": "Dataset interamente sintetico. Valori iniziali: Processi con fit verificato: 2; processi totali: 3.",
+            "tasks": [
+              "Costruisci Matrice problema-strumento-rischio. Descrivi ipotesi e precondizioni.",
+              "Esegui le tre decisioni nel simulatore e giustifica gli esiti; varia almeno un input numerico e registra il risultato.",
+              "Prova un caso limite o negativo, salva le evidenze e annota limiti e responsabile della revisione."
+            ],
+            "solution": "Scegliere lo strumento più semplice adeguato; AI solo quando il problema e i test lo giustificano. Confronta il risultato numerico con il simulatore e motiva ogni decisione rispetto al caso, non al solo punteggio.",
+            "criteria": [
+              "Artefatto specifico e dati riproducibili",
+              "Decisioni motivate e almeno una variante numerica verificata",
+              "Caso negativo, limiti e revisione documentati"
+            ],
+            "template": "Matrice problema-strumento-rischio\nIpotesi | Input | Decisione | Output | Test negativo | Limite | Responsabile | Esito revisione",
+            "simulation186": {
+              "title": "Scelta dello strumento no-code",
+              "context": "Processo A regole fisse, B classificazione incerta, C approvazione pagamenti.",
+              "decisions": [
+                {
+                  "options": [
+                    "LLM obbligatorio",
+                    "A: regole deterministiche"
+                  ],
+                  "correct": 1
+                },
+                {
+                  "options": [
+                    "B: valutazione e revisione",
+                    "Automatizza senza campione"
+                  ],
+                  "correct": 0
+                },
+                {
+                  "options": [
+                    "Pagamento automatico",
+                    "C: approvazione umana"
+                  ],
+                  "correct": 1
+                }
+              ],
+              "op": "coverage",
+              "labels": [
+                "Processi con fit verificato",
+                "processi totali"
+              ],
+              "defaults": [
+                2,
+                3
+              ],
+              "explanation": "Scegliere lo strumento più semplice adeguato; AI solo quando il problema e i test lo giustificano."
+            }
+          }
         },
         {
           "id": "b13s3",
@@ -4392,7 +4840,64 @@
               ]
             }
           ],
-          "introduction": "No-code significa creare soluzioni con strumenti visuali anziché scrivere codice. Un modulo collegato a un foglio può semplificare una raccolta dati aziendale. Oggi lo applichi a un risultato concreto: Mappa processo acquisti."
+          "introduction": "No-code significa creare soluzioni con strumenti visuali anziché scrivere codice. Un modulo collegato a un foglio può semplificare una raccolta dati aziendale. Oggi lo applichi a un risultato concreto: Mappa processo acquisti.",
+          "practiceLab": {
+            "revision": "18.06",
+            "title": "Progetto acquisti no-code",
+            "scenario": "120 richieste al mese, 10 min prima, 6 min dopo; eccezioni oltre soglia.",
+            "data": "Dataset interamente sintetico. Valori iniziali: Richieste mensili: 120; minuti prima: 10; minuti dopo: 6.",
+            "tasks": [
+              "Costruisci BPMN semplificato, regole e KPI. Descrivi ipotesi e precondizioni.",
+              "Esegui le tre decisioni nel simulatore e giustifica gli esiti; varia almeno un input numerico e registra il risultato.",
+              "Prova un caso limite o negativo, salva le evidenze e annota limiti e responsabile della revisione."
+            ],
+            "solution": "Risparmio teorico 480 min/mese; provare eccezioni, duplicati e accessi. Confronta il risultato numerico con il simulatore e motiva ogni decisione rispetto al caso, non al solo punteggio.",
+            "criteria": [
+              "Artefatto specifico e dati riproducibili",
+              "Decisioni motivate e almeno una variante numerica verificata",
+              "Caso negativo, limiti e revisione documentati"
+            ],
+            "template": "BPMN semplificato, regole e KPI\nIpotesi | Input | Decisione | Output | Test negativo | Limite | Responsabile | Esito revisione",
+            "simulation186": {
+              "title": "Progetto acquisti no-code",
+              "context": "120 richieste al mese, 10 min prima, 6 min dopo; eccezioni oltre soglia.",
+              "decisions": [
+                {
+                  "options": [
+                    "Soglia: approvazione",
+                    "Autoacquisto"
+                  ],
+                  "correct": 0
+                },
+                {
+                  "options": [
+                    "Nuovo acquisto",
+                    "Duplicato: chiave richiesta"
+                  ],
+                  "correct": 1
+                },
+                {
+                  "options": [
+                    "Monitoraggio: tempi ed errori",
+                    "Solo conteggio richieste"
+                  ],
+                  "correct": 0
+                }
+              ],
+              "op": "saving",
+              "labels": [
+                "Richieste mensili",
+                "minuti prima",
+                "minuti dopo"
+              ],
+              "defaults": [
+                120,
+                10,
+                6
+              ],
+              "explanation": "Risparmio teorico 480 min/mese; provare eccezioni, duplicati e accessi."
+            }
+          }
         }
       ],
       "masterclass": {
@@ -4491,7 +4996,62 @@
               ]
             }
           ],
-          "introduction": "Una soluzione no-code usa componenti configurabili e regole. Collegare campi e controllare i dati in ingresso evita che un processo automatico propaghi errori. Oggi parti dal significato del concetto e dalla sua utilità per il lavoro."
+          "introduction": "Una soluzione no-code usa componenti configurabili e regole. Collegare campi e controllare i dati in ingresso evita che un processo automatico propaghi errori. Oggi parti dal significato del concetto e dalla sua utilità per il lavoro.",
+          "practiceLab": {
+            "revision": "18.06",
+            "title": "Stakeholder e consenso",
+            "scenario": "20 utenti coinvolti, 12 formati, 8 non formati.",
+            "data": "Dataset interamente sintetico. Valori iniziali: Utenti formati: 12; utenti coinvolti: 20.",
+            "tasks": [
+              "Costruisci Mappa stakeholder e piano formazione. Descrivi ipotesi e precondizioni.",
+              "Esegui le tre decisioni nel simulatore e giustifica gli esiti; varia almeno un input numerico e registra il risultato.",
+              "Prova un caso limite o negativo, salva le evidenze e annota limiti e responsabile della revisione."
+            ],
+            "solution": "60% è copertura formativa, non adozione né produttività. Confronta il risultato numerico con il simulatore e motiva ogni decisione rispetto al caso, non al solo punteggio.",
+            "criteria": [
+              "Artefatto specifico e dati riproducibili",
+              "Decisioni motivate e almeno una variante numerica verificata",
+              "Caso negativo, limiti e revisione documentati"
+            ],
+            "template": "Mappa stakeholder e piano formazione\nIpotesi | Input | Decisione | Output | Test negativo | Limite | Responsabile | Esito revisione",
+            "simulation186": {
+              "title": "Stakeholder e consenso",
+              "context": "20 utenti coinvolti, 12 formati, 8 non formati.",
+              "decisions": [
+                {
+                  "options": [
+                    "Solo annuncio",
+                    "Sponsor: obiettivi e responsabilità"
+                  ],
+                  "correct": 1
+                },
+                {
+                  "options": [
+                    "Utenti: raccogli feedback",
+                    "Imponi senza ascolto"
+                  ],
+                  "correct": 0
+                },
+                {
+                  "options": [
+                    "Equipara i due",
+                    "Misura: adozione effettiva distinta da formazione"
+                  ],
+                  "correct": 1
+                }
+              ],
+              "op": "coverage",
+              "labels": [
+                "Utenti formati",
+                "utenti coinvolti"
+              ],
+              "defaults": [
+                12,
+                20
+              ],
+              "explanation": "60% è copertura formativa, non adozione né produttività."
+            }
+          }
         },
         {
           "id": "b14s2",
@@ -4585,7 +5145,62 @@
               ]
             }
           ],
-          "introduction": "Una soluzione no-code usa componenti configurabili e regole. Collegare campi e controllare i dati in ingresso evita che un processo automatico propaghi errori. Oggi approfondisci il concetto, concentrandoti sui controlli e sulle decisioni che comporta."
+          "introduction": "Una soluzione no-code usa componenti configurabili e regole. Collegare campi e controllare i dati in ingresso evita che un processo automatico propaghi errori. Oggi approfondisci il concetto, concentrandoti sui controlli e sulle decisioni che comporta.",
+          "practiceLab": {
+            "revision": "18.06",
+            "title": "Caso no-code e resistenza",
+            "scenario": "Pilota: 10 persone, 6 usano davvero, 4 non usano; timori su qualità.",
+            "data": "Dataset interamente sintetico. Valori iniziali: Utenti attivi: 6; utenti pilota: 10.",
+            "tasks": [
+              "Costruisci Piano cambiamento e soglie pilota. Descrivi ipotesi e precondizioni.",
+              "Esegui le tre decisioni nel simulatore e giustifica gli esiti; varia almeno un input numerico e registra il risultato.",
+              "Prova un caso limite o negativo, salva le evidenze e annota limiti e responsabile della revisione."
+            ],
+            "solution": "Adozione 60% nel pilota; indagare cause e qualità prima di scalare. Confronta il risultato numerico con il simulatore e motiva ogni decisione rispetto al caso, non al solo punteggio.",
+            "criteria": [
+              "Artefatto specifico e dati riproducibili",
+              "Decisioni motivate e almeno una variante numerica verificata",
+              "Caso negativo, limiti e revisione documentati"
+            ],
+            "template": "Piano cambiamento e soglie pilota\nIpotesi | Input | Decisione | Output | Test negativo | Limite | Responsabile | Esito revisione",
+            "simulation186": {
+              "title": "Caso no-code e resistenza",
+              "context": "Pilota: 10 persone, 6 usano davvero, 4 non usano; timori su qualità.",
+              "decisions": [
+                {
+                  "options": [
+                    "Resistenza: interviste e supporto",
+                    "Colpevolizza"
+                  ],
+                  "correct": 0
+                },
+                {
+                  "options": [
+                    "Solo opinioni",
+                    "Pilota: misure prima/dopo"
+                  ],
+                  "correct": 1
+                },
+                {
+                  "options": [
+                    "Decisione: criteri e revisione",
+                    "Obbligo immediato"
+                  ],
+                  "correct": 0
+                }
+              ],
+              "op": "coverage",
+              "labels": [
+                "Utenti attivi",
+                "utenti pilota"
+              ],
+              "defaults": [
+                6,
+                10
+              ],
+              "explanation": "Adozione 60% nel pilota; indagare cause e qualità prima di scalare."
+            }
+          }
         },
         {
           "id": "b14s3",
@@ -4666,7 +5281,64 @@
               ]
             }
           ],
-          "introduction": "Una soluzione no-code usa componenti configurabili e regole. Collegare campi e controllare i dati in ingresso evita che un processo automatico propaghi errori. Oggi lo applichi a un risultato concreto: Misurazione tempi ed errori."
+          "introduction": "Una soluzione no-code usa componenti configurabili e regole. Collegare campi e controllare i dati in ingresso evita che un processo automatico propaghi errori. Oggi lo applichi a un risultato concreto: Misurazione tempi ed errori.",
+          "practiceLab": {
+            "revision": "18.06",
+            "title": "Progetto KPI tempi ed errori",
+            "scenario": "Prima 8 errori/100, dopo 3/100; tempi misurati separatamente.",
+            "data": "Dataset interamente sintetico. Valori iniziali: Errori prima: 8; errori dopo: 3; volume per periodo: 100.",
+            "tasks": [
+              "Costruisci Dashboard KPI, campione e piano di controllo. Descrivi ipotesi e precondizioni.",
+              "Esegui le tre decisioni nel simulatore e giustifica gli esiti; varia almeno un input numerico e registra il risultato.",
+              "Prova un caso limite o negativo, salva le evidenze e annota limiti e responsabile della revisione."
+            ],
+            "solution": "Riduzione assoluta 5 punti percentuali, relativa 62,5%; non prova causalità. Confronta il risultato numerico con il simulatore e motiva ogni decisione rispetto al caso, non al solo punteggio.",
+            "criteria": [
+              "Artefatto specifico e dati riproducibili",
+              "Decisioni motivate e almeno una variante numerica verificata",
+              "Caso negativo, limiti e revisione documentati"
+            ],
+            "template": "Dashboard KPI, campione e piano di controllo\nIpotesi | Input | Decisione | Output | Test negativo | Limite | Responsabile | Esito revisione",
+            "simulation186": {
+              "title": "Progetto KPI tempi ed errori",
+              "context": "Prima 8 errori/100, dopo 3/100; tempi misurati separatamente.",
+              "decisions": [
+                {
+                  "options": [
+                    "Solo conteggio errori",
+                    "Denominatore: volumi comparabili"
+                  ],
+                  "correct": 1
+                },
+                {
+                  "options": [
+                    "Qualità: severità e campione",
+                    "Ignora errori gravi"
+                  ],
+                  "correct": 0
+                },
+                {
+                  "options": [
+                    "Causalità garantita",
+                    "Decisione: trend e limiti"
+                  ],
+                  "correct": 1
+                }
+              ],
+              "op": "rates",
+              "labels": [
+                "Errori prima",
+                "errori dopo",
+                "volume per periodo"
+              ],
+              "defaults": [
+                8,
+                3,
+                100
+              ],
+              "explanation": "Riduzione assoluta 5 punti percentuali, relativa 62,5%; non prova causalità."
+            }
+          }
         }
       ],
       "masterclass": {
