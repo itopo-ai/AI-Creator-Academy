@@ -1,5 +1,5 @@
 // Academy 0.16.UX1-R5 — verified shell, no auth/error response caching.
-const VERSION = "6.6.1-premium-visual-16ux1-evolution-18-11-icon2-r1";
+const VERSION = "6.6.1-premium-visual-16ux1-evolution-18-12-icon2-r1";
 const PREFIX = "ai-creator-academy-";
 const CACHE = PREFIX + VERSION;
 const HASHES = {
@@ -9,7 +9,7 @@ const HASHES = {
   "curriculum-creator.json": "b4268f4590bfdfd21adf2bdc3d4aa4f40d57befabb6f4faa6528902324eee809",
   "icon-192.png": "12d3dbfdf0d854d3c6c3b0533a3d22330383ede670174b39452ef44b1ba97b19",
   "icon-512.png": "8c2feed86daed1d960e35ba131761faaacc27b70ac185aee06b76697f28f578f",
-  "index.html": "7a49d97db0da114e171c9dceb193bd33be6ead6d0166beb639881b23ae30876c",
+  "index.html": "3d215f6db3c9d084c1ea5243434b44f5ad3a07aa7867208bbaf298951134432d",
   "manifest.webmanifest": "0b83195c29746c6a733a6d7a22a7d23bcf8f623ea7ad9bc0f878815e43382a30"
 };
 const BASE = new URL("./", self.location.href);
